@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-11-27_
+_CanadaBuys open tender notices · generated 2026-11-28_
 
-**21** open IT opportunities published in the last 1 day(s). Scanned 918 open notices (170 strict IT matches).
+**20** open IT opportunities published in the last 1 day(s). Scanned 925 open notices (173 strict IT matches).
 
 ## Cloud, data and analytics
 ### Nutanix Cloud Manager for CMHC  —  _Strong fit_
@@ -34,42 +34,6 @@ _CanadaBuys open tender notices · generated 2026-11-27_
   - &nbsp;343-990-2676InquiriesInquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
   - Bidders may submit their responses in either official language.NOTE:
 
-### TBIPS: Department of Foreign Affaires Trade and Development - Professional Services for IT Security Design Specialist and Business Analyst Level 3  —  _Possible fit_
-- **Closes:** 2026-12-15T14:00:00
-- **Published:** 2026-11-26
-- **Buyer:** Department of Foreign Affairs, Trade and Development (GAC)
-- **UNSPSC:** *Information technology consultation services
-- **Category:** *SRV
-- **Contact:** blondy.balewula@International.gc.ca
-- **Reference:** cb-661-61121176
-- **Why IT:** Cloud, data and analytics: dashboard; UNSPSC/category *Information technology consultation services
-- **Claude-fit signals:** + analyses, + analysis, + documentation, + report, + script, - installation
-
-**Technical requirements (extracted):**
-  - All deliverables shall be provided electronically in English using Microsoft Office tools unless otherwise specified.
-  - Transition documentation between systems and business processes
-  - IT Security Design Specialist Deliverables
-  - Concept of Operations (CONOPS) documents (draft and final versions)
-  - Consolidated Support Manual reports (draft and final versions)
-  - Security architecture diagrams and detailed design documentation
-  - Technical and security design specifications aligned with GAC standards
-  - Installation, configuration, and operational support procedures (documentation only)
-  - Security risk assessments, gap analyses, and mitigation recommendations
-  - Classified system support documentation for Secret-level environments (end-user devices and certified peripherals)
-  - Format and Delivery
-  - Standard formats include Word, Excel, PowerPoint, Visio, and PDF
-
-**Business requirements (extracted):**
-  - DELIVERABLES
-  - Deliverables may be produced iteratively and aligned with project phases and milestones.
-  - Each deliverable must be explicitly linked to specific tasks and must demonstrate traceability to requirements gathered during the engagement.
-  - Business Analyst Deliverables
-  - The Business Analyst resources deliverables may include, but are not limited to:
-  - Requirements traceability matrices linking requirements to design and deliverables
-  - The ITSDS resources deliverables may include, but are not limited to:
-  - Input documentation for resource, cost, and effort estimation
-  - All deliverables shall be submitted electronically via GAC-approved collaboration tools (e.g., MS Teams, SharePoint)
-
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
 - **Closes:** 2026-12-21T14:00:00
 - **Buyer:** Shared Services Canada
@@ -91,74 +55,115 @@ _CanadaBuys open tender notices · generated 2026-11-27_
   - Open competitive process.Solicitation Closing Date and Time:
   - December 21, 2026, 2:00 PM EST.Contracting Authority:
 
-
-## Cybersecurity and identity
-### EP897-271077 – Potable Water Assessment – New Brunswick  —  _Possible fit_
-- **Closes:** 2026-12-16T14:00:00
-- **Published:** 2026-11-26
-- **Buyer:** Department of Public Works and Government Services (PSPC)
-- **UNSPSC:** *Toxic and hazardous waste cleanup
-*Environmental Services
-- **Category:** *SRV
-- **Contact:** dylon.leonard@tpsgc-pwgsc.gc.ca
-- **Reference:** WS6009023685-Doc6009045204
-- **Why IT:** Cybersecurity and identity: vulnerability
-- **Claude-fit signals:** + research
-
-**Technical requirements (extracted):**
-  - _See full notice / attachments._
-
-**Business requirements (extracted):**
-  - PSPC, on behalf of Natural Resources Canada, has a requirement for potable water assessments, a sanitary survey, and a vulnerability assessment at sites in New Brunswick.
-  - This is a request for proposals (RFP) against Supply Arrangement EB281-261110 The invited firms qualified under Stream 2 ECOH, HIVE, INNU-WSP, PINCHIN, SILA REM, and STANTEC Debrief:
-  - Bidders may request a debriefing on the results of the bid solicitation.
-  - Bidders should make the request to the Contracting Authority within 15 working days from receipt of notification that their bid was unsuccessful.
-  - Proposals may be submitted in either official language of Canada.
-  - Reference the solicitation for further details.
-  - All inquires are to be directed to the Contracting Authority Dylon Leonard :
-
-### 22-EIS-750-4-14: Secure Collaboration and Advanced Data Protection Expansion  —  _Unlikely_
-[Full notice](https://www.merx.com/public/solicitations/4221406625/abstract?language=EN)
-- **Closes:** 2027-01-04T13:00:00
-- **Published:** 2026-11-26
-- **Buyer:** Export Development Canada - EDC
-- **Category:** *SRV
-- **Contact:** solicitations@edc.ca
-- **Reference:** MX-243100901241
-- **Why IT:** Cybersecurity and identity: encryption
+### Subscription Agent Services  —  _Unlikely_
+- **Closes:** 2026-12-18T14:00:00
+- **Published:** 2026-11-27
+- **Buyer:** Department of National Defence (DND)
+- **UNSPSC:** *Electronic reference material
+*Electronic publications and music
+- **Category:** *SRVTGD
+- **Contact:** ProcurementCADTC@forces.gc.ca
+- **Reference:** cb-406-70394565
+- **Why IT:** Cloud, data and analytics: cloud, dashboard
 - **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
-  - The objective of this Work Package is to mature and expand EDC&rsquo;s existing Data Protection Program by implementing secure collaboration, information governance, and encryption capabilities and extending protection to approved platforms and repositories beyond Microsoft 365.
-  - The respondent will validate and transition these capabilities into sustainable operations through an integrated Data Protection Target Operating Model, with clear ownership, governance, runbooks, and measurable risk-reduction outcomes.Bidding and Documents are available on http://www.merx.com.
-  - See https://www.merx.com/public/pricing for more information.
+  - https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/18746406
+  - Security Requirement:
+  - No Security Requirement 
 
 **Business requirements (extracted):**
-  - _See full notice / attachments._
+  - Contract Term:
+  - RFP documents will be e-mailed directly from the Contracting Authority to the Qualified Supply Arrangement Holders who are being invited to bid on this requirement.
+  - Bidders are advised that the RFP documents are not available on the CanadaBuys Tender Management Application (https://canadabuys.canada.ca) or SAP Ariba.
+  - This bid solicitation process is open only to suppliers holding a Supply Arrangement (SA) under the Request (RFSA) E60PI-23AGNT-C.
+  - The following SA holders have been invited to submit a proposal:
+  - Inquiries regarding this solicitation must be submitted to the Contracting Authority:
 
-
-## Enterprise platforms
-### Digital Registry Solution (DRS) for ISED and Corporations Canada  —  _Possible fit_
+### Security Control Centre IT Modernization Project  —  _Unlikely_
 - **Closes:** 2026-12-22T14:00:00
-- **Published:** 2026-11-26
-- **Buyer:** Department of Public Works and Government Services (PSPC)
-- **UNSPSC:** *Information Technology Broadcasting and Telecommunications
-*Software
-*Business function specific software
-*Finance accounting and enterprise resource planning ERP software
-*Content management software
-*Data management and query software
-*Security and protection software
+- **Published:** 2026-11-27
+- **Buyer:** Department of National Defence (DND)
+- **UNSPSC:** *Security or access control systems
 - **Category:** *SRV
-- **Contact:** sidi-mohammed.belcaid@tpsgc-pwgsc.gc.ca
-- **Reference:** WS4856241079-Doc6008937202
-- **Why IT:** Enterprise platforms: erp; UNSPSC/category *Information Technology Broadcasting and Telecommunications
-*Software
-*Business 
-- **Claude-fit signals:** + content
+- **Contact:** melissa.mckenney@forces.gc.ca
+- **Reference:** cb-538-93302552
+- **Why IT:** Cloud, data and analytics: cloud, saas
+- **Claude-fit signals:** - security clearance
 
 **Technical requirements (extracted):**
-  - _See full notice / attachments._
+  - The Department of National Defence has a requirement for fully supported, reliable, and robust Security Centre Software as a Service (SaaS) solution, including the supply and integration of 189 cloud enabled cameras and a Power over Ethernet voice mass notification system, to replace the existing on premises Genetec Security Center system for the Royal Military College of Canada (RMC).
+  - There are security requirements associated with this requirement.
+  - For additional information, consult the section on Security Clearances in the Offeror Requirements, and the section on security in the resulting contract.
+  - For more information on personnel and organization security screening or security clauses, bidders should refer to the Industrial Security Program (ISP) of Public Works and Government Services Canada (http://ssi-iss.tpsgc-pwgsc.gc.ca/index-eng.html) website.
+  - Consult section 5.2 of the solicitation of offers for more information.
+
+**Business requirements (extracted):**
+  - This solicitation of bids is open only to Canadian suppliers and to Suppliers of an applicable trading partner.
+  - For services requirements, Bidders must provide the required information as detailed in article 3.10 of the solicitation of offers, in order to comply with Treasury Board policies and directives on contracts awarded to former public servants.
+  - Documents may be submitted in either official language of Canada.
+
+
+## Cybersecurity and identity
+### Canadian Program for Cyber Security Certification (CPCSC) Strategic Readiness, Awareness, Learning and Training Framework  —  _Possible fit_
+- **Closes:** 2026-12-12T14:00:00
+- **Published:** 2026-11-27
+- **Buyer:** Department of Public Works and Government Services (PSPC)
+- **UNSPSC:** *In service training and manpower development
+*Training planning, facilitation and delivery services
+- **Category:** *SRV
+- **Contact:** Sara.Bulhoes@tpsgc-pwgsc.gc.ca
+- **Reference:** cb-48-47187952
+- **Why IT:** Cybersecurity and identity: cyber, cybersecurity
+- **Claude-fit signals:** + framework
+
+**Technical requirements (extracted):**
+  - Public Services and Procurement Canada (PSPC) requires a supplier to develop and deliver a Strategic Readiness, Awareness, Learning and Training Framework in support of the Canadian Program for Cyber Security Certification (CPCSC).
+  - The initiative supports national delivery across Canada and is intended to help SMEs prepare for evolving cybersecurity requirements associated with defence procurement.
+
+**Business requirements (extracted):**
+  - The resulting framework is intended to increase awareness of CPCSC requirements and improve supplier readiness through practical, accessible and bilingual learning products and services.
+
+### INVITATION TO SUBMIT AN EXPRESSION OF INTEREST (EOI) - Office Space  —  _Unlikely_
+- **Closes:** 2026-12-17T18:00:00
+- **Published:** 2026-11-27
+- **Buyer:** Department of Public Works and Government Services (PSPC)
+- **UNSPSC:** *Lease and rental of property or building
+- **Category:** *SRV
+- **Contact:** leon.lam@pwgsc-tpsgc.gc.ca
+- **Reference:** cb-302-27108342
+- **Why IT:** Cybersecurity and identity: threat
+- **Claude-fit signals:** - must be located, - physical
+
+**Technical requirements (extracted):**
+  - Public Services and Procurement Canada (PSPC) is asking interested parties to provide information for a potential lease of space that meets the following criteria:
+  - the dimensions must be compatible for efficient design and use;
+  - the physical characteristics of the Lands and the Building and the area and environment surrounding it, including neighbouring land uses, shall be compatible with the Lessee’s intended use of the accommodation;
+  - In the event of any discrepancy between the attached map and text description of the geographic boundaries, the text description shall prevail.
+  - on or before the lease commencement date, the proposed space will have to comply with all requirements contained in PSPC’s Standards for Leased Accommodation, a copy of which may be obtained from the contact listed in Section F;
+  - PSPC may wish to visit or inspect the proposed space upon reasonable notice and a threat and risk assessment may be undertaken in order to assess potential threats to the security of the proposed space and to the public.
+
+**Business requirements (extracted):**
+  - a lease term of approximately 10 years, commencing on or about November 1, 2029, with a right of early termination anytime on or after November 1, 2037 provided written notice is given at least 12 months prior;
+  - preference may be given to spaces located on the same floor;
+
+
+## Digital records and information management
+### Grants and Contributions Information Management System (GCIMS) Business and Financial Functions Integration  —  _Unlikely_
+- **Closes:** 2026-12-08T14:00:00
+- **Published:** 2026-11-27
+- **Buyer:** Office of Infrastructure of Canada (INFC)
+- **UNSPSC:** *Software
+*System or application programming management service
+- **Category:** *SRV
+- **Contact:** procurement-approvisionnement@infc.gc.ca
+- **Reference:** cb-939-28540338
+- **Why IT:** Digital records and information management: information management system; UNSPSC/category *Software
+*System or application programming management service
+- **Claude-fit signals:** —
+
+**Technical requirements (extracted):**
+  - Design and implement the functional and technical financial requirements of the Grants and Contributions Information Management System (GCIMS) for the purpose of integrating financial budgetary transactions of the department SAP solution.
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
@@ -181,47 +186,6 @@ _CanadaBuys open tender notices · generated 2026-11-27_
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
-
-### Waveform Generator for Quantum Network Signal Control  —  _Possible fit_
-- **Closes:** 2026-12-21T14:00:00
-- **Published:** 2026-11-26
-- **Buyer:** National Research Council of Canada (NRC)
-- **UNSPSC:** *Laboratory and scientific equipment
-- **Category:** *GD
-- **Contact:** daniel.rusthoven@nrc-cnrc.gc.ca
-- **Reference:** cb-305-99857969
-- **Why IT:** IT infrastructure and operations: network
-- **Claude-fit signals:** + research
-
-**Technical requirements (extracted):**
-  - Unlike standard function generators, which are limited to predefined signal types (e.g., sine, square, and triangle waves), an AWG can produce complex, custom waveforms stored in memory or created through software.
-  - AWGs are commonly used for device characterization, simulation of real-world signals, validation of electronic systems, communications testing, and research applications requiring accurate and repeatable signal generation.
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
-
-### 21C11-265297B Flatbed Trailer  —  _Possible fit (with caveats)_
-[Full notice](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032581?anId=ANONYMOUS)
-- **Closes:** 2026-12-17T14:00:00
-- **Published:** 2026-11-26
-- **Buyer:** Department of Public Works and Government Services (PSPC)
-- **UNSPSC:** *Transportation components and systems
-*Transportation related equipment and instruments
-*Transportation engineering
-- **Category:** *GD
-- **Contact:** robert.berends@tpsgc-pwgsc.gc.ca
-- **Reference:** WS5918392930-Doc6009399805
-- **Why IT:** IT infrastructure and operations: help desk
-- **Claude-fit signals:** + documentation, - supply and deliver
-
-**Technical requirements (extracted):**
-  - _See full notice / attachments._
-
-**Business requirements (extracted):**
-  - All the deliverables must be received on or before February 28, 2027.Bidders must clearly demonstrate compliance with each mandatory technical criteria.
-  - Failure to demonstrate compliance will result in the offer being deemed non-responsive, and be given no further consideration.All required supporting documentation and bid submission documents must be submitted via Ariba ONLY on, or before, 2026-02-12 by 14:00 EST.
-  - All bids submitted after 14:00 EST will result in the bid being declared non-responsive.
-  - To allow Offerors to quickly determine if the request is in line with their Offering, Only the Annex Statement of requirement is available here.
 
 ### Purchase and Install two server racks in five sheds in southern Manitoba  or equivalent, for the ROYAL CANADIReq. 2026-07-30  —  _Unlikely_
 - **Closes:** 2026-11-30T14:00:00
@@ -255,6 +219,24 @@ _CanadaBuys open tender notices · generated 2026-11-27_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
+### Help Desk Specialist - Level 2 and 3  —  _Unlikely_
+- **Closes:** 2026-12-18T14:00:00
+- **Published:** 2026-11-27
+- **Buyer:** Department of Industry (ISED)
+- **UNSPSC:** *Technical support or help desk services
+- **Category:** *SRV
+- **Contact:** cmmbidreceiving-receptiondesoffrescgm@ised-isde.gc.ca
+- **Reference:** cb-856-84773428
+- **Why IT:** IT infrastructure and operations: help desk, it support, service desk
+- **Claude-fit signals:** —
+
+**Technical requirements (extracted):**
+  - IT Support Services Directorate (ITSSD) provides full time Service Desk and Desktop Support Services to approximately 5,600 clients within ISED in the National Capital Region (NCR) and approximately 1,400 users in the Regions.
+
+**Business requirements (extracted):**
+  - These services are currently provided by a resource base of both government employees and contracted resources.
+  - On an ongoing basis , ITSSD requires the services of Level 2 and Level 3 bilingual (English/French) Help Desk Specialists to supplement existing resources on an "as and when required" basis at ISED.
+
 
 ## Other IT
 ### RFQ – NVIDIA OEM (CAI-GPU-H200 NVL) hardware for RCMP  —  _Strong fit_
@@ -278,6 +260,27 @@ _CanadaBuys open tender notices · generated 2026-11-27_
   - submit a response to a solicitation;c.
   - be awarded contracts and receive contract amendments;
   - submit invoices and receive payment status updates.To register, please go to https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login and click Register Now.
+
+### Air Freight Rate Data Services for Canadian International  Origin / Destination Trade Flows  —  _Strong fit_
+- **Closes:** 2026-12-17T14:00:00
+- **Published:** 2026-11-27
+- **Buyer:** Department of Transport (TC)
+- **UNSPSC:** *Data services
+- **Category:** *GD
+- **Contact:** tony.youness@tc.gc.ca
+- **Reference:** cb-162-19030011
+- **Why IT:** UNSPSC/category *Data services
+- **Claude-fit signals:** + analysis, + report
+
+**Technical requirements (extracted):**
+  - Transport Canada (TC) is interested in developing expertise and analytical capacity related to the visibility and performance of transportation systems and supply chains.
+  - The purpose of this requirement is to procure weekly air cargo freight rate data for Canada's international air trade flows, where either the origin or destination is a Canadian city or airport.
+  - This data will provide TC with access to weekly origin-destination freight rates across different commodities categories and weight classes.
+  - The data service must include freight rates expressed on a per-kilogram or per-ton for each origin/destination pair, based on actual, verifiable transactions by airlines and/or carriers, such as air waybills.
+
+**Business requirements (extracted):**
+  - Transport Canada provides leadership in transportation through the coordinated investigation of transportation infrastructure, land development, regulations, technology tools, and resources.
+  - The Contractor must grant TC with the right to generate analysis and create reports using the data.
 
 ### GCITSM NextGen - What We Heard Report - BPM025298  —  _Strong fit_
 - **Closes:** 2027-01-08T00:00:00
@@ -332,25 +335,6 @@ _CanadaBuys open tender notices · generated 2026-11-27_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
-### PR26646 W8474-27DS30 Department of National Defence Red Hat subscription licenses  —  _Unlikely_
-[Full notice](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032548?anId=ANONYMOUS)
-- **Closes:** 2026-12-04T14:00:00
-- **Published:** 2026-11-26
-- **Buyer:** Department of Public Works and Government Services (PSPC)
-- **UNSPSC:** *Software
-- **Category:** *GD
-- **Contact:** michael.macdonald@tpsgc-pwgsc.gc.ca
-- **Reference:** WS6000474812-Doc6008937186
-- **Why IT:** UNSPSC/category *Software
-- **Claude-fit signals:** —
-
-**Technical requirements (extracted):**
-  - _See full notice / attachments._
-
-**Business requirements (extracted):**
-  - On behalf of Department of National Defence, Public Services and Procurement Canada is issuing the attached Request for Quotation (RFQ) W8474-27DS30 for the purchase of Red Hat subscription licenses.All prices quoted in the RFQ must be provided in CAD.Should your company have any questions, please direct them to:
-  - michael.macdonald@tpsgc-pwgsc.gc.caAll Bid submissions must be received no later than December 4st 2026 @ 2:00PM EST.
-
 ### UP Xtreme ARL.Intel Core Ultra 7 for DND  —  _Unlikely_
 - **Closes:** 2026-12-07T14:00:00
 - **Buyer:** Shared Services Canada
@@ -393,36 +377,6 @@ _CanadaBuys open tender notices · generated 2026-11-27_
 
 
 ## Software and application development
-### Lunar Surface Logistics Architecture Study  —  _Strong fit_
-- **Closes:** 2026-12-22T14:00:00
-- **Published:** 2026-11-26
-- **Buyer:** Canadian Space Agency (CSA)
-- **UNSPSC:** *Application or technology research and development service
-- **Category:** *SRV
-- **Contact:** kacendra.dion@asc-csa.gc.ca
-- **Reference:** cb-351-45339845
-- **Why IT:** Software and application development: technology research and development; UNSPSC/category *Application or technology research and development service
-- **Claude-fit signals:** + analysis, + evaluation, + framework, + guidance, + research
-
-**Technical requirements (extracted):**
-  - The architecture study conducted as part of this SOW aims to inform and guide the strategic development of the targeted capability area identified in Section 4.1, necessary to enable a sustainable and resilient presence on the lunar surface.
-  - This study must support long-term exploration objectives below by identifying the functional, operational, and technical enablers required for successful human and robotic operations on the lunar surface, while also forward-looking beyond exploration of the Moon (e.g., Mars).
-  - The objectives of this LSEI Architecture Study are as follows:
-  - Sub-Architecture
-  - Specific sub-architecture for LSL must be defined and analyzed in detail.
-  - Sub-architecture must identify key system elements with their driving needs, interfaces, operational concepts, performance requirements and constraints, while also showing how it integrates into the broader lunar surface architecture.
-  - The objective is to ensure that sub-architectures are both individually robust and collectively interoperable, enabling modular evolution and alignment with the overall roadmap for lunar exploration and sustained operations.
-  - Strategic Integration and Interoperability 
-  - Clarify and map out strategic ties of the capability area to the integrated surface exploration architecture.
-  - The analysis must reflect technical feasibility and market interests while including considerations of interoperability, scalability, and alignment with long-term international exploration goals on the lunar surface.
-  - Establish a domain-specific reference architecture that informs future mission planning and guides concept definition, technology development, testing, and system-level integration.
-  - The reference architecture concept must support sustained human and robotic lunar surface exploration operations.
-
-**Business requirements (extracted):**
-  - Where possible, conduct trade space analysis and evaluation between the various landscape items to determine advantages, disadvantages, and potential risks.
-  - Reference Framework for Development
-  - The roadmap should illustrate how capabilities grow over time (from early demonstration missions to sustained lunar presence) highlighting critical milestones, decision points, and dependencies.
-
 ### NVIDIA Sparks and Developer Kit for the Department of National Defence  —  _Possible fit_
 - **Closes:** 2026-12-02T14:00:00
 - **Buyer:** Shared Services Canada
