@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-03_
+_CanadaBuys open tender notices · generated 2026-12-04_
 
-**17** open IT opportunities published in the last 1 day(s). Scanned 951 open notices (184 strict IT matches).
+**20** open IT opportunities published in the last 1 day(s). Scanned 972 open notices (189 strict IT matches).
 
 ## Cloud, data and analytics
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
@@ -26,6 +26,27 @@ _CanadaBuys open tender notices · generated 2026-12-03_
   - December 21, 2026, 2:00 PM EST.Contracting Authority:
 
 
+## Cybersecurity and identity
+### IRB-Genetec Security System Replacement and Upgrade  —  _Unlikely_
+- **Closes:** 2027-01-08T14:00:00
+- **Published:** 2026-12-03
+- **Buyer:** Immigration and Refugee Board (IRB)
+- **UNSPSC:** *Security or access control systems
+*Closed circuit television CCTV system
+- **Category:** *SRVTGD
+- **Contact:** jade.mccartney@irb-cisr.gc.ca
+- **Reference:** cb-271-42364709
+- **Why IT:** Cybersecurity and identity: cyber, cybersecurity
+- **Claude-fit signals:** —
+
+**Technical requirements (extracted):**
+  - IRB requires the replacement of its existing security systems to address end-of-life concerns, cybersecurity risks, supportability limitations, and enterprise integration requirements.
+  - The replacement solution shall be based on the Genetec Security Center platform and delivered as a single, unified security management system incorporating Access Control (ACS), Closed-Circuit Television (CCTV), and Perimeter Detection System (PDS) capabilities.
+
+**Business requirements (extracted):**
+  - _See full notice / attachments._
+
+
 ## IT infrastructure and operations
 ### Fluke Products or equivalent  —  _Strong fit_
 - **Closes:** 2026-12-15T00:00:00
@@ -48,7 +69,7 @@ _CanadaBuys open tender notices · generated 2026-12-03_
   - _See full notice / attachments._
 
 ### Splunk Maintenance and Support                                      Request for Quotation (RFQ)  —  _Possible fit_
-- **Closes:** 2026-12-04T15:00:00
+- **Closes:** 2026-12-08T15:00:00
 - **Buyer:** Shared Services Canada
 - **GSIN:** *JX7025EA
 - **Category:** *SRVTGD
@@ -83,68 +104,52 @@ _CanadaBuys open tender notices · generated 2026-12-03_
   - N/AThe Crown retains the right to negotiate with suppliers on any procurement.The responsive bid with the lowest evaluated price will be recommended for award of a contract.To access the solicitation and submit your bid click the following link:
   - https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login&nbsp;Documents may be submitted in either official language of Canada.All enquiries related to this solicitation must be addressed in writing to:Michael BoualavongSenior Procurement Officer Shared Services Canada 270 Albert Street, 9th FloorOttawa, ON K1P 5G8Telephone:
 
-### Provide Preparator Services for an artifact collection in the care of Parks Canada  —  _Possible fit (with caveats)_
-- **Closes:** 2026-12-14T14:00:00
-- **Published:** 2026-12-02
-- **Buyer:** Parks Canada Agency (PC)
-- **UNSPSC:** *Material packing and handling
-*Packing
-*Specialized warehousing and storage
-- **Category:** *SRV
-- **Contact:** bonnie.knott@pc.gc.ca
-- **Reference:** cb-805-61068122
-- **Why IT:** IT infrastructure and operations: storage
-- **Claude-fit signals:** + writing, - in-person
-
-**Technical requirements (extracted):**
-  - Work performed will ensure items are protected and compliant with conservation, handling, and transport standards.
-
-**Business requirements (extracted):**
-  - BIDS RECEIVED BY FAX AND EMAIL WILL BE ACCEPTED AS OFFICIAL.
-  - PARKS CANADA IS NOT CURRENTLY ACCEPTING BIDS VIA SAP ARIBA, YOU MUST SUBMIT YOUR BID VIA FAX OR EMAIL AS INDICATED IN THE SOLICITATION DOCUMENT.
-  - BIDS RECEIVED IN-PERSON OR BY COURIER WILL NOT BE ACCEPTED.
-  - The only acceptable email address for responses to the bid solicitation is soumissionsest-bidseast@pc.gc.ca .
-  - Bids submitted by email directly to the Contracting Authority or to any email address other than soumissionsest-bidseast@pc.gc.ca will not be accepted.
-  - The only acceptable facsimile for responses to bid solicitations is 1-877-558-2349
-  - The Bidder is responsible for any failure attributable to the transmission or receipt of the emailed bid due to file size.
-  - The Bidder should be cognisant of the size of the email as a whole, and not only the attachments.
-  - If the email size is too large, the Bidder should send the bid in multiple emails properly labeled with the solicitation number, project name, and indicate how many emails are included (ex.
-  - Emails with links to bid documents will not be accepted.
-  - Bid documents must be sent as email attachments.
-  - PERIOD OF CONTRACT / DELIVERY DATE
-
-### SNUC Bravo Canyon Intel Atom x7425E for DND  —  _Unlikely_
-- **Closes:** 2026-12-03T14:00:00
+### Alteryx Designer & Intelligence for CRTC  —  _Possible fit_
+- **Closes:** 2026-12-18T11:00:00
 - **Buyer:** Shared Services Canada
-- **GSIN:** *N7025405
+- **GSIN:** *N7030AG
 - **Category:** *GD
-- **Contact:** Emmett,Lloyd
-- **Reference:** SSC-26-00035494:T
-- **Why IT:** IT infrastructure and operations: network; GSIN *N7025405
-- **Claude-fit signals:** —
+- **Contact:** Arsène,Keza
+- **Reference:** SSC-26-00035616:T
+- **Why IT:** IT infrastructure and operations: network, telecommunication; GSIN *N7030AG
+- **Claude-fit signals:** + document, + evaluation, + spreadsheet, - supply of
+
+**Technical requirements (extracted):**
+  - Requirement Description Canadian Radio-Television and Telecommunications(CRTC) has a requirement for the procurement of Alteryx Software
+  - This Request for Quote is issued pursuant to Software standard subscription Renewal Supply Arrangement (SLSA) # EN578-232335/065/SMS.
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alteryx Software
+  - 1Security RequirementNoneContracting AuthorityName:
+  - Software Licensing Supply Arrangement (SLSA) RFSA [L&#39;arrangement en mati&#232;re d&#39;approvisionnement portant sur l&#39;achat de licences de logiciels]&nbsp;
+
+**Business requirements (extracted):**
+  - 2026-12- 04Closing Date:
+  - Selective tenderingThe following Supply Arrangement Holders and Class-1 Resellers have been invited to submit a proposal:&nbsp;
+  - Only suppliers who are pre-qualified and have been issued a supply arrangement are eligible to bid.
+  - Non-SA holders cannot be awarded a contract unless and until the Supply Arrangement Authority (SAA) has issued a Supply Arrangement to that supplier for the products and/or services contained in the bid.
+  - Canada is not required to delay the award of a resulting contract pending the evaluation of an arrangement and issuance of a Supply Arrangement by the Supply Arrangement Authority.Requirement Details&nbsp;:Product:
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;14Contract duration:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  - &nbsp;&nbsp;from February 4, 2027 up to and including February 3, 2028Planned number of contracts:
+  - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1Contract duration:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  - from February 4, 2027 up to and including February 3, 2028Planned number of contracts:
+  - &nbsp;&nbsp;&nbsp;343-990-2382InquiriesInquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
+  - Bidders may submit their responses in either official language.NOTE:
+
+### 18 GHz FieldFox Handheld Analyzer and EMF Triaxial Antenna  —  _Possible fit (with caveats)_
+- **Closes:** 2026-12-18T14:00:00
+- **Published:** 2026-12-03
+- **Buyer:** Department of Industry (ISED)
+- **UNSPSC:** *Electronic hardware and component parts and accessories
+- **Category:** *GD
+- **Contact:** veronique.dion@ised-isde.gc.ca
+- **Reference:** cb-244-49428198
+- **Why IT:** IT infrastructure and operations: telecommunication
+- **Claude-fit signals:** + research, - field work
 
 **Technical requirements (extracted):**
   - _See full notice / attachments._
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
-
-### Pumpkin Water Tank  —  _Unlikely_
-- **Closes:** 2026-12-15T16:00:00
-- **Published:** 2026-12-02
-- **Buyer:** Government of the Northwest Territories (GNWT)
-- **UNSPSC:** *Water storage tanks
-- **Category:** *GD
-- **Contact:** psstendersfortsmith@gov.nt.ca
-- **Reference:** cb-363-57496694
-- **Why IT:** IT infrastructure and operations: storage
-- **Claude-fit signals:** - supply of
-
-**Technical requirements (extracted):**
-  - _See full notice / attachments._
-
-**Business requirements (extracted):**
-  - https://contracts.fin.gov.nt.ca/
 
 ### open-architecture 4U 60-bay storage servers or equivalent  —  _Unlikely_
 - **Closes:** 2026-12-16T00:00:00
@@ -238,24 +243,6 @@ _CanadaBuys open tender notices · generated 2026-12-03_
   - https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login&nbsp;Documents may be submitted in either official language of Canada.All enquiries related to this solicitation must be addressed in writing to:Emily Meas1-343-990-2635Procurement Officer Shared Services Canada 270 Albert Street, 9th floorOttawa, Ontario K1P 5G8Email:
   - SSC Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board- Amendment 000
 
-### 0E174-261405 - Analytical Statistical software, Canadian Institutes of Health Research  —  _Possible fit_
-- **Closes:** 2026-12-18T14:00:00
-- **Published:** 2026-12-02
-- **Buyer:** Department of Public Works and Government Services (PSPC)
-- **UNSPSC:** *Software
-- **Category:** *GD
-- **Contact:** stephane.devost@tpsgc-pwgsc.gc.ca
-- **Reference:** WS6007152576-Doc6017751489
-- **Why IT:** UNSPSC/category *Software
-- **Claude-fit signals:** + research
-
-**Technical requirements (extracted):**
-  - All documents must be completed:- Software Publisher Authorization Form
-
-**Business requirements (extracted):**
-  - stephane.devost@tpsgc-pwgsc.gc.ca All bid responses to this RFQ must be submitted through the SAP Ariba posting:
-  - All Bid submissions must be received no later than December 18, 2026 @ 2:00PM EST.
-
 ### 16” & 24” Touch Screen Monitors  —  _Possible fit (with caveats)_
 - **Closes:** 2026-12-08T14:00:00
 - **Buyer:** Shared Services Canada
@@ -290,6 +277,25 @@ _CanadaBuys open tender notices · generated 2026-12-03_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
+### Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.  —  _Unlikely_
+- **Closes:** 2026-12-24T14:00:00
+- **Published:** 2026-12-03
+- **Buyer:** Department of Foreign Affairs, Trade and Development (GAC)
+- **UNSPSC:** *Information Technology Service Delivery
+- **Category:** *SRV
+- **Contact:** Tony.Truong@international.gc.ca
+- **Reference:** cb-129-49066136
+- **Why IT:** UNSPSC/category *Information Technology Service Delivery
+- **Claude-fit signals:** —
+
+**Technical requirements (extracted):**
+  - Global Affairs Canada (GAC) is modernizing its information management (IM) and digital workplace platform capabilities to provide a consistent end user digital experience regardless of geographical location.
+  - In alignment with the Departmental Digital Strategy and Data Strategy, GAC must implement modern, secure, and compliant information management solutions and services.
+  - The objective of this procurement is to obtain professional services under TBIPS Streams A.6, A.7, I.5, I.10, B.1, and P.1 to support the planning, design, implementation, and ongoing sustainment of a M365 Collaboration and Information Management solution.
+
+**Business requirements (extracted):**
+  - _See full notice / attachments._
+
 ### Local Internet Access Services (LIAS)  —  _Unlikely_
 - **Closes:** 2065-04-27T09:15:00
 - **Buyer:** Shared Services Canada
@@ -315,7 +321,110 @@ _CanadaBuys open tender notices · generated 2026-12-03_
   - Resources are available to assist your business with account setup and support.
 
 
+## Software and application development
+### DTB Accelerating In-Flight Projects  —  _Strong fit_
+- **Closes:** 2026-12-18T14:00:00
+- **Published:** 2026-12-03
+- **Buyer:** Department of Health (HC)
+- **UNSPSC:** *Information technology consultation services
+*Computer services
+- **Category:** *SRV
+- **Contact:** sayedelias.abedi@hc-sc.gc.ca
+- **Reference:** cb-685-84545057
+- **Why IT:** Software and application development: developer, programmer; UNSPSC/category *Information technology consultation services
+*Computer services
+- **Claude-fit signals:** + document, + writing
+
+**Technical requirements (extracted):**
+  - RFP Bidding Information:
+  - National Capital Region
+  - A.1 Application / Software Architect – Level 3
+  - A.6 Programmer / Software Developer – Level 3 
+  - B.14 Technical Writer – Level 2
+  - I.1 Data Conversion Specialist – Level 3
+  - / IDS Systems Consultants Inc.
+  - Systemscope Inc.
+  - The purpose of this requirement is to obtain informatics professional services using Task Authorizations (TA) to assist in the implementation of the Digital Government Strategy for the DTB at HC and PHAC through the provision of architecture and development  informatics professional services.
+  - There are security requirements associated with this requirement.
+  - For additional information, consult Part 6
+  - Security, Financial and Other Requirements, and Part 7 – Resulting Contract Clauses.
+
+**Business requirements (extracted):**
+  - RFP documents will not be emailed directly by the Contracting Authority to the Qualified Supply Arrangement Holders who are being invited or request to be invited to bid on this requirement.
+  - Instead, all documents for this Request for Proposal (RFP) are available to download in Word format, on CanadaBuys, in both official languages, under the Bidding Details tab of this NPP.
+  - All Questions & Answers (Q&A), including any resulting RFP amendments, will be uploaded directly to CanadaBuys as they become available and will NOT be emailed directly to any Bidders.
+  - It is the responsibility of the Bidder to monitor the tender notice on CANADABUYS.CANADA.CA for any activity such as RFP amendments, Q&A’s or bid extensions.
+  - Documents may be submitted in either official language.
+  - The requirement is intended to result in the award of one (1) contract.
+  - The following SA Holders have been invited to submit a proposal:
+  - Contract Services Inc.
+  - The services required will include requirements for individual resources to manage specific tasks and teams of resources to undertake activities on a project basis.
+  - Please note that SA Holders do not need to have the required clearance to submit a bid.
+  - For more information on personnel and organization security screening or security clauses, Bidders should refer to the Contract Security Program of Public Works and Government Services Canada (http://www.tpsgc-pwgsc.gc.ca/esc-src/introduction-eng.html) website.
+  - Applicable Trade Agreements:
+
+
 ## Software licensing
+### HIP RedHat Renewal for IRCC  —  _Strong fit_
+- **Closes:** 2026-12-14T14:00:00
+- **Buyer:** Shared Services Canada
+- **GSIN:** *N7030
+- **Category:** *GD
+- **Contact:** Billel,Abbas
+- **Reference:** SSC-26-00035641:T
+- **Why IT:** Software licensing: adp software, software licensing; GSIN *N7030
+- **Claude-fit signals:** + document, + evaluation
+
+**Technical requirements (extracted):**
+  - 35641&nbsp;Organization Name:Immigration, Refugees and Citizenship CanadaSolicitation Date:2026-12-01Closing Date:2026-12-14 at 14:00 Eastern Time (EST)
+  - Requirement DescriptionImmigration, Refugees and Citizenship Canada has a requirement for one (01) year renewal of Red Hat OpenShift Container Platform, Application Foundations and Developer Hub subscriptions, including associated support.
+  - This Request for Quote is issued pursuant to Software Licensing Supply Arrangement (SLSA) # EN578-232335/078/SMS.Tendering Procedure:
+  - Unilogik Systems Inc.
+  - 1&nbsp;Security Requirement
+  - Software Licensing Supply Arrangement (SLSA) RFSA [L&#39;arrangement en mati&#232;re d&#39;approvisionnement portant sur l&#39;achat de licences de logiciels]
+
+**Business requirements (extracted):**
+  - AMD001:&nbsp;Resellers on the SLSA list who could not be added to the P2P event due to technical issues will now be able to add themselves and submit their bids directly through P2P.NOTICE OF PROPOSED PROCUREMENT (NPP)
+  - Selective tenderingThe following Supply Arrangement Holders and Class-1 Resellers have been invited to submit a proposal:
+  - Only suppliers who are pre-qualified and have been issued a supply arrangement are eligible to bid.
+  - Non-SA holders cannot be awarded a contract unless and until the Supply Arrangement Authority (SAA) has issued a Supply Arrangement to that supplier for the products and/or services contained in the bid.
+  - Canada is not required to delay the award of a resulting contract pending the evaluation of an arrangement and issuance of a Supply Arrangement by the Supply Arrangement Authority.Requirement Details&nbsp;:Product:
+  - As per the table 1 of the RFQContract duration:
+  - From December 17, 2026 up to and including December 16, 2027.Planned number of contracts:
+  - Contracting Authority
+  - Inquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
+  - Bidders may submit their responses in either official language.NOTE:
+
+### Red Hat Enterprise Linux for DND  —  _Possible fit_
+- **Closes:** 2026-12-17T02:00:00
+- **Buyer:** Shared Services Canada
+- **GSIN:** *N7030
+- **Category:** *GD
+- **Contact:** Billel,Abbas
+- **Reference:** SSC-26-00035695:T
+- **Why IT:** Software licensing: adp software, software licensing; GSIN *N7030
+- **Claude-fit signals:** + document, + evaluation, - physical
+
+**Technical requirements (extracted):**
+  - Requirement DescriptionDepartment of National Defence has a requirement for one (01) year renewal of 40 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) subscriptions, including 12x5 telephone and web support, for January 8, 2027, to January 7, 2028.
+  - This Request for Quote is issued pursuant to Software Licensing Supply Arrangement (SLSA) # EN578-232335/078/SMS.Tendering Procedure:
+  - Unilogik Systems Inc.
+  - Red Hat Enterprise Linux softwareLicense type:
+  - 1&nbsp;Security Requirement
+  - Software Licensing Supply Arrangement (SLSA) RFSA [L&#39;arrangement en mati&#232;re d&#39;approvisionnement portant sur l&#39;achat de licences de logiciels]
+
+**Business requirements (extracted):**
+  - 35695&nbsp;Organization Name:Department of National DefenceSolicitation Date:2026-12-04Closing Date:2026-12-17 at 14:00 Eastern Time (EST)
+  - Selective tenderingThe following Supply Arrangement Holders and Class-1 Resellers have been invited to submit a proposal:
+  - Only suppliers who are pre-qualified and have been issued a supply arrangement are eligible to bid.
+  - Non-SA holders cannot be awarded a contract unless and until the Supply Arrangement Authority (SAA) has issued a Supply Arrangement to that supplier for the products and/or services contained in the bid.
+  - Canada is not required to delay the award of a resulting contract pending the evaluation of an arrangement and issuance of a Supply Arrangement by the Supply Arrangement Authority.Requirement Details&nbsp;:Product:
+  - As per the table 1 of the RFQContract duration:
+  - From January 08, 2027 up to and including January 07, 2028.Planned number of contracts:
+  - Contracting Authority
+  - Inquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
+  - Bidders may submit their responses in either official language.NOTE:
+
 ### Blockchain RFP for CRA  —  _Unlikely_
 - **Closes:** 2026-12-18T16:00:00
 - **Buyer:** Shared Services Canada
