@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-04_
+_CanadaBuys open tender notices · generated 2026-12-05_
 
-**20** open IT opportunities published in the last 1 day(s). Scanned 972 open notices (189 strict IT matches).
+**23** open IT opportunities published in the last 1 day(s). Scanned 979 open notices (192 strict IT matches).
 
 ## Cloud, data and analytics
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
@@ -27,21 +27,102 @@ _CanadaBuys open tender notices · generated 2026-12-04_
 
 
 ## Cybersecurity and identity
-### IRB-Genetec Security System Replacement and Upgrade  —  _Unlikely_
-- **Closes:** 2027-01-08T14:00:00
-- **Published:** 2026-12-03
-- **Buyer:** Immigration and Refugee Board (IRB)
-- **UNSPSC:** *Security or access control systems
-*Closed circuit television CCTV system
-- **Category:** *SRVTGD
-- **Contact:** jade.mccartney@irb-cisr.gc.ca
-- **Reference:** cb-271-42364709
-- **Why IT:** Cybersecurity and identity: cyber, cybersecurity
+### CubeSat Deployment Opportunities in Low Earth Orbit  —  _Possible fit_
+- **Closes:** 2027-01-13T14:00:00
+- **Published:** 2026-12-04
+- **Buyer:** Canadian Space Agency (CSA)
+- **UNSPSC:** *Scientific or research satellites
+*Low earth orbit satellites
+*Sun synchronous orbit satellites
+- **Category:** *SRV
+- **Contact:** johnathon.gillis@asc-csa.gc.ca
+- **Reference:** cb-232-72280187
+- **Why IT:** Cybersecurity and identity: sso
+- **Claude-fit signals:** + research
+
+**Technical requirements (extracted):**
+  - The Canadian Space Agency (CSA) requires a Contractor to provide transportation, integration, launch and deployment services for its CubeSat Mission 1 (CM-1), a 16U spacecraft intended to demonstrate and validate Canadian space science, technologies and payloads in orbit.
+  - Future missions will be authorized through individual Task Authorizations (TAs) specifying the applicable scope of work, spacecraft configuration, technical requirements, deliverables and schedules.
+
+**Business requirements (extracted):**
+  - The Contractor will be responsible for providing all personnel, facilities, equipment, materials, transportation, integration, launch, deployment and management services necessary to successfully deliver the spacecraft into its designated operational orbit.
+  - The resulting Contract will also provide Canada with the option, at its sole discretion, to authorize launch services for up to four (4) additional CubeSat missions (CM-2, CM-3, CM-4 and CM-5) during the Contract period.
+  - The services will support CSA's objectives of increasing access to space and enabling cost-effective in-space demonstration and validation of Canadian technologies.
+
+### SOLUTIONS-BASED INFORMATICS PROFESSIONAL SERVICES (SBIPS) - SBIPS - NEICS and NEXCOL Hosting, Operations, Maintenance and Disaster Recovery Services  —  _Possible fit (with caveats)_
+- **Closes:** 2026-12-19T14:00:00
+- **Published:** 2026-12-04
+- **Buyer:** Department of Foreign Affairs, Trade and Development (GAC)
+- **UNSPSC:** *Computer services
+- **Category:** *SRV
+- **Contact:** netsanet.hailu-mamo@international.gc.ca
+- **Reference:** cb-34-59729582
+- **Why IT:** Cybersecurity and identity: cyber, cybersecurity; UNSPSC/category *Computer services
+- **Claude-fit signals:** + document, + writing, - must be located, - security clearance
+
+**Technical requirements (extracted):**
+  - SOLUTIONS-BASED INFORMATICS PROFESSIONAL SERVICES (SBIPS)
+  - This requirement is open only to holders of the SBIPS Supply Arrangement EN537-05IT01 qualified in the National Capital Region.
+  - CGI Information Systems and Management Consultants Inc.
+  - Mindwire Systems Ltd.
+  - Global Affairs Canada requires a contractor to provide comprehensive managed hosting, infrastructure operations, application support and maintenance, cybersecurity, and disaster recovery services for the New Export Import Control System (NEICS) and New Export Controls Online (NEXCOL), including the Sanctions subsystem.
+  - support system upgrades and digital transformation activities;
+  - provide cybersecurity monitoring and protection;
+  - The contractor must support a production availability target of 99.5%, a recovery time objective of 24 hours and a recovery point objective of no more than four hours.
+  - The work will be performed primarily at contractor facilities and data centres located in Canada.
+  - Production and alternate environments must be located in separate data centres on separate electrical grids.
+  - There are security requirements associated with this requirement.
+  - Security requirement identifier:
+
+**Business requirements (extracted):**
+  - Anticipated contract award:
+  - One (1) contract.
+  - PricewaterhouseCoopers LLP
+  - The contractor will host, operate, maintain and support the production, pre-production, training and disaster recovery environments;
+  - Supply Arrangement Holders do not need to hold the required clearance to submit a bid.
+  - Bidders should consult Part 6, Security, Financial and Other Requirements, and Part 7, Resulting Contract Clauses, of the solicitation.
+  - The contract includes access to Controlled Goods;
+  - Applicable Trade Agreements
+  - ·	the Canadian Free Trade Agreement (CFTA), 
+  - ·	the Canada-Chile Free Trade Agreement (CCFTA),
+  - ·	the Canada-Columbia Free Trade Agreement (CColFTA)
+  - ·	the Canada-European Union Comprehensive Economic and Trade Agreement (CETA),
+
+### INVITATION TO SUBMIT AN EXPRESSION OF INTEREST (EOI) - RESIDENTIAL SPACE FOR LEASE ILAUTQUIJUT TUNIHIYAGANI ILAUYUMANIQAT (EOI)  —  _Unlikely_
+- **Closes:** 2026-12-22T18:00:00
+- **Published:** 2026-12-04
+- **Buyer:** Department of Public Works and Government Services (PSPC)
+- **UNSPSC:** *Lease and rental of property or building
+- **Category:** *SRV
+- **Contact:** candace.joudrey@pwgsc-tpsgc.gc.ca
+- **Reference:** cb-600-82320017
+- **Why IT:** Cybersecurity and identity: threat
+- **Claude-fit signals:** - must be located, - on site, - physical
+
+**Technical requirements (extracted):**
+  - Public Services and Procurement Canada (PSPC) is asking interested Registered Inuit Firms and other parties to provide information for a potential lease of residential space that meets the following criteria:
+  - o	the physical characteristics of the land, the building and the area and environment surrounding it, including neighbouring land uses, shall be compatible with the Lessee’s intended use of the accommodation.
+  - all other applicable Codes and Standards and all local laws and by-laws.
+  - PSPC may wish to visit or inspect the proposed space upon reasonable notice and a threat and risk assessment may be undertaken in order to assess potential threats to the security of the proposed space and to the public.
+  - Inungnut Kivgaqtit Pitarutitlu Kanatami (PSPC) apiqhiyut ilauyumayunik Atiliuqtaaqhimayut Inuit Havakviit aalalu ilagiyauyut pipkaiyaagani hivunikhijutikhanik atulaaqmaga inuit inikhainik pijutauyunik ukuniga piqaqtukhanik:
+
+**Business requirements (extracted):**
+  - a lease term of approximately five (5) years, commencing on or before April 1, 2027;
+  - PSPC will reserve the right to early terminate any or all units with 90 days’ notice prior to the intended early termination date;
+
+### Complete threat and risk assessment  —  _Unlikely_
+- **Closes:** 2027-01-13T14:00:00
+- **Published:** 2026-12-04
+- **Buyer:** Canadian Food Inspection Agency (CFIA)
+- **UNSPSC:** *Risk or hazard assessment
+- **Category:** *SRV
+- **Contact:** alexander.lisowski@inspection.gc.ca
+- **Reference:** cb-289-55841879
+- **Why IT:** Cybersecurity and identity: threat
 - **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
-  - IRB requires the replacement of its existing security systems to address end-of-life concerns, cybersecurity risks, supportability limitations, and enterprise integration requirements.
-  - The replacement solution shall be based on the Genetec Security Center platform and delivered as a single, unified security management system incorporating Access Control (ACS), Closed-Circuit Television (CCTV), and Perimeter Detection System (PDS) capabilities.
+  - _See full notice / attachments._
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
@@ -133,23 +214,6 @@ _CanadaBuys open tender notices · generated 2026-12-04_
   - from February 4, 2027 up to and including February 3, 2028Planned number of contracts:
   - &nbsp;&nbsp;&nbsp;343-990-2382InquiriesInquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
   - Bidders may submit their responses in either official language.NOTE:
-
-### 18 GHz FieldFox Handheld Analyzer and EMF Triaxial Antenna  —  _Possible fit (with caveats)_
-- **Closes:** 2026-12-18T14:00:00
-- **Published:** 2026-12-03
-- **Buyer:** Department of Industry (ISED)
-- **UNSPSC:** *Electronic hardware and component parts and accessories
-- **Category:** *GD
-- **Contact:** veronique.dion@ised-isde.gc.ca
-- **Reference:** cb-244-49428198
-- **Why IT:** IT infrastructure and operations: telecommunication
-- **Claude-fit signals:** + research, - field work
-
-**Technical requirements (extracted):**
-  - _See full notice / attachments._
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
 
 ### open-architecture 4U 60-bay storage servers or equivalent  —  _Unlikely_
 - **Closes:** 2026-12-16T00:00:00
@@ -243,6 +307,23 @@ _CanadaBuys open tender notices · generated 2026-12-04_
   - https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login&nbsp;Documents may be submitted in either official language of Canada.All enquiries related to this solicitation must be addressed in writing to:Emily Meas1-343-990-2635Procurement Officer Shared Services Canada 270 Albert Street, 9th floorOttawa, Ontario K1P 5G8Email:
   - SSC Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board- Amendment 000
 
+### DATA SECURITY ASSESSMENT TEAM  —  _Possible fit_
+- **Closes:** 2026-12-29T12:00:00
+- **Published:** 2026-12-04
+- **Buyer:** Department of National Defence (DND)
+- **UNSPSC:** *Information technology consultation services
+- **Category:** *SRV
+- **Contact:** DGMPTRFP-DDPDGTPM-1@FORCES.GC.CA
+- **Reference:** cb-671-9206113
+- **Why IT:** UNSPSC/category *Information technology consultation services
+- **Claude-fit signals:** + categoriz
+
+**Technical requirements (extracted):**
+  - The Department of National Defence (DND) has a requirement for a Data Security Assessment Team to define the security, information protection, secure information exchange, security categorization, access control, and compartmentation requirements associated with the modernization of the Canadian Armed Forces (CAF) Human Resources, Workforce Management, Defence Readiness, and Military Pay capabilities.
+
+**Business requirements (extracted):**
+  - _See full notice / attachments._
+
 ### 16” & 24” Touch Screen Monitors  —  _Possible fit (with caveats)_
 - **Closes:** 2026-12-08T14:00:00
 - **Buyer:** Shared Services Canada
@@ -277,25 +358,6 @@ _CanadaBuys open tender notices · generated 2026-12-04_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
-### Request for Proposal TBIPS - Modern Microsoft 365 (M365) Collaboration and Information Management Solution Support.  —  _Unlikely_
-- **Closes:** 2026-12-24T14:00:00
-- **Published:** 2026-12-03
-- **Buyer:** Department of Foreign Affairs, Trade and Development (GAC)
-- **UNSPSC:** *Information Technology Service Delivery
-- **Category:** *SRV
-- **Contact:** Tony.Truong@international.gc.ca
-- **Reference:** cb-129-49066136
-- **Why IT:** UNSPSC/category *Information Technology Service Delivery
-- **Claude-fit signals:** —
-
-**Technical requirements (extracted):**
-  - Global Affairs Canada (GAC) is modernizing its information management (IM) and digital workplace platform capabilities to provide a consistent end user digital experience regardless of geographical location.
-  - In alignment with the Departmental Digital Strategy and Data Strategy, GAC must implement modern, secure, and compliant information management solutions and services.
-  - The objective of this procurement is to obtain professional services under TBIPS Streams A.6, A.7, I.5, I.10, B.1, and P.1 to support the planning, design, implementation, and ongoing sustainment of a M365 Collaboration and Information Management solution.
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
-
 ### Local Internet Access Services (LIAS)  —  _Unlikely_
 - **Closes:** 2065-04-27T09:15:00
 - **Buyer:** Shared Services Canada
@@ -322,46 +384,65 @@ _CanadaBuys open tender notices · generated 2026-12-04_
 
 
 ## Software and application development
-### DTB Accelerating In-Flight Projects  —  _Strong fit_
-- **Closes:** 2026-12-18T14:00:00
-- **Published:** 2026-12-03
-- **Buyer:** Department of Health (HC)
-- **UNSPSC:** *Information technology consultation services
-*Computer services
+### Programmer/Analyst Services  —  _Strong fit_
+- **Closes:** 2026-12-22T14:00:00
+- **Published:** 2026-12-04
+- **Buyer:** Department of National Defence (DND)
+- **UNSPSC:** *Software or hardware engineering
 - **Category:** *SRV
-- **Contact:** sayedelias.abedi@hc-sc.gc.ca
-- **Reference:** cb-685-84545057
-- **Why IT:** Software and application development: developer, programmer; UNSPSC/category *Information technology consultation services
-*Computer services
-- **Claude-fit signals:** + document, + writing
+- **Contact:** Shannon.Mady@forces.gc.ca
+- **Reference:** cb-310-81076599
+- **Why IT:** Software and application development: programmer, programming; UNSPSC/category *Software or hardware engineering
+- **Claude-fit signals:** + analysis, + report
 
 **Technical requirements (extracted):**
-  - RFP Bidding Information:
-  - National Capital Region
-  - A.1 Application / Software Architect – Level 3
-  - A.6 Programmer / Software Developer – Level 3 
-  - B.14 Technical Writer – Level 2
-  - I.1 Data Conversion Specialist – Level 3
-  - / IDS Systems Consultants Inc.
-  - Systemscope Inc.
-  - The purpose of this requirement is to obtain informatics professional services using Task Authorizations (TA) to assist in the implementation of the Digital Government Strategy for the DTB at HC and PHAC through the provision of architecture and development  informatics professional services.
-  - There are security requirements associated with this requirement.
-  - For additional information, consult Part 6
-  - Security, Financial and Other Requirements, and Part 7 – Resulting Contract Clauses.
+  - Please note that this solicitation is being competed exclusively among suppliers pre-qualified under the TBIPS Supply Arrangement in the National Capital Region (NCR) for the A.7 Programmer/Analyst – Senior category.
+  - The required services include application maintenance and support, database reporting, application-level programming updates, troubleshooting and issue resolution, system and data modifications, and technical advisory services related to the modernization and redevelopment of selected application modules using newer technologies.
+  - Resources must also demonstrate a thorough understanding of software engineering principles, departmental technology requirements and standards, and the ability to translate business requirements into effective technical solutions.
+  - In addition, the resources will be required to collaborate closely with business stakeholders and technical teams, provide expertise in database reporting and data management, support ongoing system evolution, and conduct knowledge and code transfer activities to ensure the continued sustainability and supportability of the MariTime® application by Canadian Coast Guard information technology personnel.
 
 **Business requirements (extracted):**
-  - RFP documents will not be emailed directly by the Contracting Authority to the Qualified Supply Arrangement Holders who are being invited or request to be invited to bid on this requirement.
-  - Instead, all documents for this Request for Proposal (RFP) are available to download in Word format, on CanadaBuys, in both official languages, under the Bidding Details tab of this NPP.
-  - All Questions & Answers (Q&A), including any resulting RFP amendments, will be uploaded directly to CanadaBuys as they become available and will NOT be emailed directly to any Bidders.
-  - It is the responsibility of the Bidder to monitor the tender notice on CANADABUYS.CANADA.CA for any activity such as RFP amendments, Q&A’s or bid extensions.
-  - Documents may be submitted in either official language.
-  - The requirement is intended to result in the award of one (1) contract.
-  - The following SA Holders have been invited to submit a proposal:
-  - Contract Services Inc.
-  - The services required will include requirements for individual resources to manage specific tasks and teams of resources to undertake activities on a project basis.
-  - Please note that SA Holders do not need to have the required clearance to submit a bid.
-  - For more information on personnel and organization security screening or security clauses, Bidders should refer to the Contract Security Program of Public Works and Government Services Canada (http://www.tpsgc-pwgsc.gc.ca/esc-src/introduction-eng.html) website.
-  - Applicable Trade Agreements:
+  - The Canadian Coast Guard (CCG) requires the services of up to two (2) Level 3 Programmer/Analyst resources to provide maintenance, support, and enhancement services for MariTime®, CCG’s in-house human resources management system for seagoing personnel.
+  - The proposed resources must possess extensive experience in software analysis, design, development, testing, implementation, and support within a complex operational environment.
+
+### Cloud Based Command and Control (CBC2)  —  _Possible fit_
+- **Closes:** 2027-01-04T14:00:00
+- **Published:** 2026-12-04
+- **Buyer:** Department of National Defence (DND)
+- **UNSPSC:** *Information Technology Service Delivery
+- **Category:** *SRV
+- **Contact:** DapServicesBidReceiving-DoaServicesReceptionDesSoumissions@forces.gc.ca
+- **Reference:** cb-136-81085299
+- **Why IT:** Software and application development: application services, developer, programmer; UNSPSC/category *Information Technology Service Delivery
+- **Claude-fit signals:** + analysis, + document, + documentation, + training material, - security clearance
+
+**Technical requirements (extracted):**
+  - This requirement is only open to the below list of pre-qualified suppliers under the Task-Based Informatics Professional Services (TBIPS).
+  - Information Management/information Services
+  - One (1) A.1 Applications/Software Architect, Level 3;
+  - Four (4) A.6 Programmer/Software Developers, Level 3;
+  - One (1) A.8 System Analyst, Level 2;
+  - One (1) I.9 System Administrator, Level 3;
+  - One (1) I.10 Technical Architect, Level 3;
+  - One (1) C.3 Information Technology Security TRA and C&A Analyst, Level 3.
+  - BIDDERS ARE ADVISED THAT RFP DOCUMENTS ARE NOT AVAILABLE ON THE GOVERNMENT ELECTRONIC TENDERING SYSTEM.
+  - 81160000 – Information Technology Service Delivery
+  - National Capital Region
+  - Security Requirement:
+
+**Business requirements (extracted):**
+  - Number of Contracts:
+  - This bid solicitation is intended to result in the award of one (1) contract for twenty-four (24) months.
+  - Request for Proposal (RFP) documents will be e-mailed directly, from the DND Point of Contact (DND POC) to the Qualified Supply Arrangement Holders who are being invited to bid on this requirement.
+  - The estimated annual level of effort is 240 days per resource.
+  - Estimated time frame of contract:
+  - Enquiries regarding this Request for Proposal (RFP) requirement must be submitted to the DND POC listed below.
+  - DapServicesBidReceiving-DoaServicesReceptionDesSoumissions@forces.gc.ca
+  - The Department of National Defence requires twelve resources with specific skill sets and experience of varying categories listed in the Task Based Information Management Professional Services (TBIPS) Supply Arrangement (SA).
+  - These resources will form part of a Cloud Based Command and Control (CBC2) Development and Support Team whose functions will be to support the development process environment:
+  - Documents may be submitted in either official language of Canada.
+  - The Method of Supply provides suppliers with an on-going opportunity to become prequalified for participation in future bidding opportunities.
+  - Eagle Professional Resources Inc.
 
 
 ## Software licensing
