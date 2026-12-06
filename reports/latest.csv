@@ -1,11 +1,5 @@
 it_category,claude_tier,title,close_date,pub_date,buyer,gsin,unspsc,category,contact_email,notice_url,why_it
 "Cloud, data and analytics",Possible fit,BPM026968 - Containerized HPC and AI Module for the NRC,2026-12-21T14:00:00,,Shared Services Canada,*N7025,,*GD,,,"Cloud, data and analytics: artificial intelligence; GSIN *N7025"
-Cybersecurity and identity,Possible fit,CubeSat Deployment Opportunities in Low Earth Orbit,2027-01-13T14:00:00,2026-12-04,Canadian Space Agency (CSA),,"*Scientific or research satellites
-*Low earth orbit satellites
-*Sun synchronous orbit satellites",*SRV,johnathon.gillis@asc-csa.gc.ca,,Cybersecurity and identity: sso
-Cybersecurity and identity,Possible fit (with caveats),"SOLUTIONS-BASED INFORMATICS PROFESSIONAL SERVICES (SBIPS) - SBIPS - NEICS and NEXCOL Hosting, Operations, Maintenance and Disaster Recovery Services",2026-12-19T14:00:00,2026-12-04,"Department of Foreign Affairs, Trade and Development (GAC)",,*Computer services,*SRV,netsanet.hailu-mamo@international.gc.ca,,"Cybersecurity and identity: cyber, cybersecurity; UNSPSC/category *Computer services"
-Cybersecurity and identity,Unlikely,INVITATION TO SUBMIT AN EXPRESSION OF INTEREST (EOI) - RESIDENTIAL SPACE FOR LEASE ILAUTQUIJUT TUNIHIYAGANI ILAUYUMANIQAT (EOI),2026-12-22T18:00:00,2026-12-04,Department of Public Works and Government Services (PSPC),,*Lease and rental of property or building,*SRV,candace.joudrey@pwgsc-tpsgc.gc.ca,,Cybersecurity and identity: threat
-Cybersecurity and identity,Unlikely,Complete threat and risk assessment,2027-01-13T14:00:00,2026-12-04,Canadian Food Inspection Agency (CFIA),,*Risk or hazard assessment,*SRV,alexander.lisowski@inspection.gc.ca,,Cybersecurity and identity: threat
 IT infrastructure and operations,Strong fit,Fluke Products or equivalent,2026-12-15T00:00:00,,Shared Services Canada,"*JX7025EA
 *N7025405",,"*GD
 *SRVTGD",,,"IT infrastructure and operations: network, network infrastructure"
@@ -17,14 +11,11 @@ Other IT,Strong fit,GCITSM NextGen - What We Heard Report - BPM025298,2027-01-08
 Other IT,Possible fit,Apple Mac Studio Workstations – Z1U4 and accessories or equivalent  for Library and Archives Canada,2026-12-08T14:00:00,,Shared Services Canada,*N7010,,*GD,,,GSIN *N7010
 Other IT,Possible fit,RFQ – NVIDIA OEM (CAI-GPU-H200 NVL) hardware for RCMP,2026-12-09T14:00:00,,Shared Services Canada,*N7020,,*GD,,,GSIN *N7020
 Other IT,Possible fit,Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board,2026-12-15T14:00:00,,Shared Services Canada,*N7010126,,*GD,,,GSIN *N7010126
-Other IT,Possible fit,DATA SECURITY ASSESSMENT TEAM,2026-12-29T12:00:00,2026-12-04,Department of National Defence (DND),,*Information technology consultation services,*SRV,DGMPTRFP-DDPDGTPM-1@FORCES.GC.CA,,UNSPSC/category *Information technology consultation services
 Other IT,Possible fit (with caveats),16” & 24” Touch Screen Monitors,2026-12-08T14:00:00,,Shared Services Canada,"*N7010
 *N7025150",,*GD,,,"GSIN *N7010
 *N7025150"
 Other IT,Unlikely,UP Xtreme ARL.Intel Core Ultra 7 for DND,2026-12-07T14:00:00,,Shared Services Canada,*N7035,,*GD,,,GSIN *N7035
 Other IT,Unlikely,Local Internet Access Services (LIAS),2065-04-27T09:15:00,,Shared Services Canada,*D304A,,*SRV,,,GSIN *D304A
-Software and application development,Strong fit,Programmer/Analyst Services,2026-12-22T14:00:00,2026-12-04,Department of National Defence (DND),,*Software or hardware engineering,*SRV,Shannon.Mady@forces.gc.ca,,"Software and application development: programmer, programming; UNSPSC/category *Software or hardware engineering"
-Software and application development,Possible fit,Cloud Based Command and Control (CBC2),2027-01-04T14:00:00,2026-12-04,Department of National Defence (DND),,*Information Technology Service Delivery,*SRV,DapServicesBidReceiving-DoaServicesReceptionDesSoumissions@forces.gc.ca,,"Software and application development: application services, developer, programmer; UNSPSC/category *Information Technology Service Delivery"
 Software licensing,Strong fit,HIP RedHat Renewal for IRCC,2026-12-14T14:00:00,,Shared Services Canada,*N7030,,*GD,,,"Software licensing: adp software, software licensing; GSIN *N7030"
 Software licensing,Possible fit,Red Hat Enterprise Linux for DND,2026-12-17T02:00:00,,Shared Services Canada,*N7030,,*GD,,,"Software licensing: adp software, software licensing; GSIN *N7030"
 Software licensing,Unlikely,Blockchain RFP for CRA,2026-12-18T16:00:00,,Shared Services Canada,*N7030,,*GD,,,Software licensing: adp software; GSIN *N7030
