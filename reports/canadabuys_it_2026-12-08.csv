@@ -1,0 +1,21 @@
+it_category,claude_tier,title,close_date,pub_date,buyer,gsin,unspsc,category,contact_email,notice_url,why_it
+"Cloud, data and analytics",Possible fit,BPM026968 - Containerized HPC and AI Module for the NRC,2026-12-21T14:00:00,,Shared Services Canada,*N7025,,*GD,,,"Cloud, data and analytics: artificial intelligence; GSIN *N7025"
+IT infrastructure and operations,Strong fit,Fluke Products or equivalent,2026-12-15T00:00:00,,Shared Services Canada,"*JX7025EA
+*N7025405",,"*GD
+*SRVTGD",,,"IT infrastructure and operations: network, network infrastructure"
+IT infrastructure and operations,Possible fit,Splunk Maintenance and Support                                      Request for Quotation (RFQ),2026-12-08T15:00:00,,Shared Services Canada,*JX7025EA,,*SRVTGD,,,IT infrastructure and operations: network
+IT infrastructure and operations,Possible fit,2BH6218155/A - Apple 16-inch MacBook Pro with M5 Max Chip(space black) or equivalent for DND,2026-12-16T14:00:00,,Shared Services Canada,*N7010,,*GD,,,IT infrastructure and operations: storage; GSIN *N7010
+IT infrastructure and operations,Possible fit,Alteryx Designer & Intelligence for CRTC,2026-12-18T11:00:00,,Shared Services Canada,*N7030AG,,*GD,,,"IT infrastructure and operations: network, telecommunication; GSIN *N7030AG"
+IT infrastructure and operations,Unlikely,open-architecture 4U 60-bay storage servers or equivalent,2026-12-16T00:00:00,,Shared Services Canada,*N7020,,*GD,,,"IT infrastructure and operations: server, storage; GSIN *N7020"
+Other IT,Strong fit,GCITSM NextGen - What We Heard Report - BPM025298,2027-01-08T00:00:00,,Shared Services Canada,*D302A,,*SRV,,,GSIN *D302A
+Other IT,Possible fit,Apple Mac Studio Workstations – Z1U4 and accessories or equivalent  for Library and Archives Canada,2026-12-08T14:00:00,,Shared Services Canada,*N7010,,*GD,,,GSIN *N7010
+Other IT,Possible fit,RFQ – NVIDIA OEM (CAI-GPU-H200 NVL) hardware for RCMP,2026-12-09T14:00:00,,Shared Services Canada,*N7020,,*GD,,,GSIN *N7020
+Other IT,Possible fit,Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board,2026-12-15T14:00:00,,Shared Services Canada,*N7010126,,*GD,,,GSIN *N7010126
+Other IT,Possible fit (with caveats),16” & 24” Touch Screen Monitors,2026-12-08T14:00:00,,Shared Services Canada,"*N7010
+*N7025150",,*GD,,,"GSIN *N7010
+*N7025150"
+Other IT,Unlikely,UP Xtreme ARL.Intel Core Ultra 7 for DND,2026-12-07T14:00:00,,Shared Services Canada,*N7035,,*GD,,,GSIN *N7035
+Other IT,Unlikely,Local Internet Access Services (LIAS),2065-04-27T09:15:00,,Shared Services Canada,*D304A,,*SRV,,,GSIN *D304A
+Software licensing,Strong fit,HIP RedHat Renewal for IRCC,2026-12-14T14:00:00,,Shared Services Canada,*N7030,,*GD,,,"Software licensing: adp software, software licensing; GSIN *N7030"
+Software licensing,Possible fit,Red Hat Enterprise Linux for DND,2026-12-17T02:00:00,,Shared Services Canada,*N7030,,*GD,,,"Software licensing: adp software, software licensing; GSIN *N7030"
+Software licensing,Unlikely,Blockchain RFP for CRA,2026-12-18T16:00:00,,Shared Services Canada,*N7030,,*GD,,,Software licensing: adp software; GSIN *N7030
