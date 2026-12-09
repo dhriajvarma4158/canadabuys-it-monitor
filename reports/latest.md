@@ -1,11 +1,11 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-08_
+_CanadaBuys open tender notices · generated 2026-12-09_
 
-**16** open IT opportunities published in the last 1 day(s). Scanned 977 open notices (192 strict IT matches).
+**16** open IT opportunities published in the last 1 day(s). Scanned 976 open notices (192 strict IT matches).
 
 ## Cloud, data and analytics
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
-- **Closes:** 2026-12-21T14:00:00
+- **Closes:** 2027-01-27T14:00:00
 - **Buyer:** Shared Services Canada
 - **GSIN:** *N7025
 - **Category:** *GD
@@ -23,7 +23,7 @@ _CanadaBuys open tender notices · generated 2026-12-08_
 **Business requirements (extracted):**
   - Canadian Free Trade Agreement (CFTA), Canada–Chile Free Trade Agreement, Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), Canada–Colombia Free Trade Agreement, Canada-European Union Comprehensive Economic and Trade Agreement (CETA), Canada–Honduras Free Trade Agreement, Canada–Korea Free Trade Agreement, Canada–Panama Free Trade Agreement, Canada–Peru Free Trade Agreement, Canada–Ukraine Free Trade Agreement, Canada-United Kingdom Trade Continuity Agreement, World Trade Organization–Agreement on Government Procurement (WTO-GPA)Procurement Strategy for Indigenous Business (PSIB):
   - Open competitive process.Solicitation Closing Date and Time:
-  - December 21, 2026, 2:00 PM EST.Contracting Authority:
+  - January 27, 2027, 2:00 PM EST.Contracting Authority:
 
 
 ## IT infrastructure and operations
@@ -125,10 +125,27 @@ _CanadaBuys open tender notices · generated 2026-12-08_
 
 **Technical requirements (extracted):**
   - open-architecture 4U 60-bay storage servers or equivalent
-  - SSC open-architecture 4U 60-bay storage servers or equivalent- Amendment 000
+  - SSC open-architecture 4U 60-bay storage servers or equivalent- Amendment 001
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
+
+### 2BP6-216315 - Secure Multifunction Desktop Network Printers for DND  —  _Unlikely_
+- **Closes:** 2026-12-22T14:00:00
+- **Buyer:** Shared Services Canada
+- **GSIN:** *JX7025AJ
+- **Category:** *SRVTGD
+- **Contact:** Channary,Luy
+- **Reference:** SSC-26-00035733:T
+- **Why IT:** IT infrastructure and operations: network
+- **Claude-fit signals:** - supply and deliver
+
+**Technical requirements (extracted):**
+  - The Department of National Defence has a requirement for thirty (30) secure multifunction desktop network printers.
+  - Secure Multifunction Desktop Network Printers for DND- Amendment 000
+
+**Business requirements (extracted):**
+  - This Contract is for the supply and delivery of the products identified in Annex A.&nbsp;
 
 
 ## Other IT
@@ -216,22 +233,6 @@ _CanadaBuys open tender notices · generated 2026-12-08_
 - **Why IT:** GSIN *N7010
 *N7025150
 - **Claude-fit signals:** + documentation, - supply and deliver
-
-**Technical requirements (extracted):**
-  - _See full notice / attachments._
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
-
-### UP Xtreme ARL.Intel Core Ultra 7 for DND  —  _Unlikely_
-- **Closes:** 2026-12-07T14:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7035
-- **Category:** *GD
-- **Contact:** Rebecca,Sukkar
-- **Reference:** SSC-26-00035613:T
-- **Why IT:** GSIN *N7035
-- **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
   - _See full notice / attachments._
