@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-09_
+_CanadaBuys open tender notices · generated 2026-12-10_
 
-**16** open IT opportunities published in the last 1 day(s). Scanned 976 open notices (192 strict IT matches).
+**13** open IT opportunities published in the last 1 day(s). Scanned 973 open notices (190 strict IT matches).
 
 ## Cloud, data and analytics
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
@@ -43,23 +43,6 @@ _CanadaBuys open tender notices · generated 2026-12-09_
   - Shared Services Canada (SSC) requires a Fluke Networks fiber optic testing solution capable of testing, certifying, and troubleshooting single-mode and multimode fiber infrastructure to support 10 Gbps uplink connectivity.
   - The solution must provide accurate fault localization, fast OTDR testing, automated event analysis and Pass/Fail assessment, bidirectional testing, and integrated visual fault identification.
   - It must also support Fluke Networks LinkWare PC for measurement analysis and reporting, including native .flw files and PDF exports, while meeting applicable ISO/IEC and TIA standards.The objective is to ensure reliable and efficient validation, maintenance, and certification of SSC&#39;s fiber optic network infrastructure.&nbsp;
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
-
-### Splunk Maintenance and Support                                      Request for Quotation (RFQ)  —  _Possible fit_
-- **Closes:** 2026-12-08T15:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *JX7025EA
-- **Category:** *SRVTGD
-- **Contact:** Oliver,Librada
-- **Reference:** SSC-26-00035517:T
-- **Why IT:** IT infrastructure and operations: network
-- **Claude-fit signals:** + report
-
-**Technical requirements (extracted):**
-  - Shared Services Canada (SSC) requires the renewal of maintenance and support services for its existing perpetual Cisco (Splunk) software licenses listed in Annex B – Inventory Inventaire.
-  - These services ensure continued access to vendor technical support, software updates, security patches, and assistance necessary to maintain the platform’s operational effectiveness, security, and reliability in supporting government IT monitoring, reporting, and analytics.&nbsp;
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
@@ -165,25 +148,6 @@ _CanadaBuys open tender notices · generated 2026-12-09_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
-### Apple Mac Studio Workstations – Z1U4 and accessories or equivalent  for Library and Archives Canada  —  _Possible fit_
-- **Closes:** 2026-12-08T14:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7010
-- **Category:** *GD
-- **Contact:** Sébastien Majd,Darif
-- **Reference:** SSC-26-00035645:T
-- **Why IT:** GSIN *N7010
-- **Claude-fit signals:** + writing
-
-**Technical requirements (extracted):**
-  - Resolicitation due to system error.&nbsp;
-  - &nbsp;Security Requirements:
-
-**Business requirements (extracted):**
-  - 60 federal government working days from contract award.
-  - N/AThe Crown retains the right to negotiate with suppliers on any procurement.The responsive bid with the lowest evaluated price will be recommended for award of a contract.To access the solicitation and submit your bid click the following link:
-  - https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login&nbsp;Documents may be submitted in either official language of Canada.All enquiries related to this solicitation must be addressed in writing to:Sebastien DarifProcurement Officer Shared Services Canada 270 Albert Street, 9th FloorOttawa, ON K1P 5G8Telephone:
-
 ### RFQ – NVIDIA OEM (CAI-GPU-H200 NVL) hardware for RCMP  —  _Possible fit_
 - **Closes:** 2026-12-09T14:00:00
 - **Buyer:** Shared Services Canada
@@ -221,24 +185,6 @@ _CanadaBuys open tender notices · generated 2026-12-09_
   - N/AThe Crown retains the right to negotiate with suppliers on any procurement.The responsive bid with the lowest evaluated price will be recommended for award of a contract.To access the solicitation and submit your bid click the following link:
   - https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login&nbsp;Documents may be submitted in either official language of Canada.All enquiries related to this solicitation must be addressed in writing to:Emily Meas1-343-990-2635Procurement Officer Shared Services Canada 270 Albert Street, 9th floorOttawa, Ontario K1P 5G8Email:
   - SSC Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board- Amendment 000
-
-### 16” & 24” Touch Screen Monitors  —  _Possible fit (with caveats)_
-- **Closes:** 2026-12-08T14:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7010
-*N7025150
-- **Category:** *GD
-- **Contact:** Corey,Griffin
-- **Reference:** SSC-26-00035479:T
-- **Why IT:** GSIN *N7010
-*N7025150
-- **Claude-fit signals:** + documentation, - supply and deliver
-
-**Technical requirements (extracted):**
-  - _See full notice / attachments._
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
 
 ### Local Internet Access Services (LIAS)  —  _Unlikely_
 - **Closes:** 2065-04-27T09:15:00
