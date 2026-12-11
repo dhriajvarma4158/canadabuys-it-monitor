@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-10_
+_CanadaBuys open tender notices · generated 2026-12-11_
 
-**13** open IT opportunities published in the last 1 day(s). Scanned 973 open notices (190 strict IT matches).
+**13** open IT opportunities published in the last 1 day(s). Scanned 978 open notices (194 strict IT matches).
 
 ## Cloud, data and analytics
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
@@ -46,6 +46,36 @@ _CanadaBuys open tender notices · generated 2026-12-10_
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
+
+### R217957 Jira  —  _Strong fit_
+- **Closes:** 2026-12-21T14:00:00
+- **Buyer:** Shared Services Canada
+- **GSIN:** *N7030AG
+- **Category:** *GD
+- **Contact:** Adam,Fox
+- **Reference:** SSC-26-00035744:T
+- **Why IT:** IT infrastructure and operations: data center, network; GSIN *N7030AG
+- **Claude-fit signals:** + document, + evaluation, + spreadsheet
+
+**Technical requirements (extracted):**
+  - Requirement DescriptionEnvironment and Climate Change Canada has a requirement for the procurement of Jira Data Center software.
+  - This Request for Quote is issued pursuant to Software Licensing Supply Arrangement (SLSA) #EN578-232335/136/SMS.Tendering Procedure:
+  - Avant Systems Group Manitoba Ltd.
+  - Jira Software Data Center (500 user)License type:
+  - 1&nbsp;Security Requirement
+  - Software Licensing Supply Arrangement (SLSA) RFSA [L&#39;arrangement en mati&#232;re d&#39;approvisionnement portant sur l&#39;achat de licences de logiciels]
+
+**Business requirements (extracted):**
+  - BPM027063Organization Name:Environment and Climate Change CanadaSolicitation Date:December 10, 2026Closing Date:December 21, 2026 @ 2:00pm Eastern Time (EST)
+  - Selective tenderingThe following Supply Arrangement Holders and Class-1 Resellers have been invited to submit a proposal:
+  - Only suppliers who are pre-qualified and have been issued a supply arrangement are eligible to bid.
+  - Non-SA holders cannot be awarded a contract unless and until the Supply Arrangement Authority (SAA) has issued a Supply Arrangement to that supplier for the products and/or services contained in the bid.
+  - Canada is not required to delay the award of a resulting contract pending the evaluation of an arrangement and issuance of a Supply Arrangement by the Supply Arrangement Authority.Requirement Details&nbsp;:Product:
+  - 1Contract duration:
+  - 12 monthsPlanned number of contracts:
+  - Contracting Authority
+  - Inquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
+  - Bidders may submit their responses in either official language.NOTE:
 
 ### 2BH6218155/A - Apple 16-inch MacBook Pro with M5 Max Chip(space black) or equivalent for DND  —  _Possible fit_
 - **Closes:** 2026-12-16T14:00:00
@@ -148,24 +178,6 @@ _CanadaBuys open tender notices · generated 2026-12-10_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
-### RFQ – NVIDIA OEM (CAI-GPU-H200 NVL) hardware for RCMP  —  _Possible fit_
-- **Closes:** 2026-12-09T14:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7020
-- **Category:** *GD
-- **Contact:** Ryma,Brahiti
-- **Reference:** SSC-26-00035087:T
-- **Why IT:** GSIN *N7020
-- **Claude-fit signals:** + document
-
-**Technical requirements (extracted):**
-  - SSC RFQ – NVIDIA OEM (CAI-GPU-H200 NVL) hardware for RCMP- Amendment 002
-
-**Business requirements (extracted):**
-  - to publish the “Questions and Answers – Questions et r&#233;ponses (2026-12-03)" document that answers a question regarding the solicitation closing date.
-  - To publish amendment 002 to the RFQ to extend the closing date of the solicitation to December 9, 2026.
-  - All other terms and conditions of this solicitation remain the same.&nbsp;
-
 ### Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board  —  _Possible fit_
 - **Closes:** 2026-12-15T14:00:00
 - **Buyer:** Shared Services Canada
@@ -184,7 +196,7 @@ _CanadaBuys open tender notices · generated 2026-12-10_
   - 40 federal government working days from contract award.
   - N/AThe Crown retains the right to negotiate with suppliers on any procurement.The responsive bid with the lowest evaluated price will be recommended for award of a contract.To access the solicitation and submit your bid click the following link:
   - https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login&nbsp;Documents may be submitted in either official language of Canada.All enquiries related to this solicitation must be addressed in writing to:Emily Meas1-343-990-2635Procurement Officer Shared Services Canada 270 Albert Street, 9th floorOttawa, Ontario K1P 5G8Email:
-  - SSC Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board- Amendment 000
+  - SSC Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board- Amendment 001
 
 ### Local Internet Access Services (LIAS)  —  _Unlikely_
 - **Closes:** 2065-04-27T09:15:00
