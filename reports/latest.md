@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-11_
+_CanadaBuys open tender notices · generated 2026-12-12_
 
-**13** open IT opportunities published in the last 1 day(s). Scanned 978 open notices (194 strict IT matches).
+**14** open IT opportunities published in the last 1 day(s). Scanned 978 open notices (198 strict IT matches).
 
 ## Cloud, data and analytics
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
@@ -138,7 +138,7 @@ _CanadaBuys open tender notices · generated 2026-12-11_
 
 **Technical requirements (extracted):**
   - open-architecture 4U 60-bay storage servers or equivalent
-  - SSC open-architecture 4U 60-bay storage servers or equivalent- Amendment 001
+  - SSC open-architecture 4U 60-bay storage servers or equivalent- Amendment 002
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
@@ -159,6 +159,22 @@ _CanadaBuys open tender notices · generated 2026-12-11_
 
 **Business requirements (extracted):**
   - This Contract is for the supply and delivery of the products identified in Annex A.&nbsp;
+
+### W2485 - PureStorage  —  _Unlikely_
+- **Closes:** 2026-12-30T14:00:00
+- **Buyer:** Shared Services Canada
+- **GSIN:** *AJ212512
+- **Category:** *SRV
+- **Contact:** Gary ,Presley
+- **Reference:** SSC-26-00035767:T
+- **Why IT:** IT infrastructure and operations: network
+- **Claude-fit signals:** —
+
+**Technical requirements (extracted):**
+  - _See full notice / attachments._
+
+**Business requirements (extracted):**
+  - _See full notice / attachments._
 
 
 ## Other IT
