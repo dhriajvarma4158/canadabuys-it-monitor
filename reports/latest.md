@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-12_
+_CanadaBuys open tender notices · generated 2026-12-13_
 
-**14** open IT opportunities published in the last 1 day(s). Scanned 978 open notices (198 strict IT matches).
+**14** open IT opportunities published in the last 1 day(s). Scanned 986 open notices (201 strict IT matches).
 
 ## Cloud, data and analytics
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
