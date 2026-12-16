@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
 _CanadaBuys open tender notices · generated 2026-12-16_
 
-**15** open IT opportunities published in the last 1 day(s). Scanned 990 open notices (201 strict IT matches).
+**17** open IT opportunities published in the last 1 day(s). Scanned 979 open notices (194 strict IT matches).
 
 ## Cloud, data and analytics
 ### VMware Cloud Foundation for CATSA  —  _Strong fit_
@@ -32,49 +32,25 @@ _CanadaBuys open tender notices · generated 2026-12-16_
   - InquiriesInquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
   - Bidders may submit their responses in either official language.NOTE:
 
-### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
-- **Closes:** 2027-01-27T14:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7025
-- **Category:** *GD
-- **Contact:** Eric,Lavigne
-- **Reference:** SSC-26-00035565:T
-- **Why IT:** Cloud, data and analytics: artificial intelligence; GSIN *N7025
-- **Claude-fit signals:** + research
+### Digital Recruitment Platform  —  _Unlikely_
+- **Closes:** 2026-12-29T14:00:00
+- **Published:** 2026-12-15
+- **Buyer:** Department of National Defence (DND)
+- **UNSPSC:** *Software
+- **Category:** *SRV
+- **Contact:** DSPCOSCCGSolicitationsinbox-DCASSOBoitedereceptiondessollicitationsduGCC@forces.gc.ca
+- **Reference:** cb-611-29272449
+- **Why IT:** Cloud, data and analytics: saas; UNSPSC/category *Software
+- **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
-  - Containerized High-Performance Computing (HPC) and Artificial Intelligence (AI) Modulefor the National Research Council of CanadaDescription:
-  - Canada is seeking offers from Offerors to design, supply, deliver, install, integrate, test, commission, and provide ongoing support for a containerized High-Performance Computing (HPC) and Artificial Intelligence (AI) Module for the National Research Council of Canada.
-  - The period of the Contract is for five (5) years from date of Contract Award.Security Requirement:
-  - There is a security requirement applicable to this solicitation.Trade Agreements:
+  - the Government of Canada (GC) Software as a Service (SaaS) Supply Arrangement (SA) with the Public Services and Procurement Canada (PSPC) file number EN578-191593.
 
 **Business requirements (extracted):**
-  - Canadian Free Trade Agreement (CFTA), Canada–Chile Free Trade Agreement, Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), Canada–Colombia Free Trade Agreement, Canada-European Union Comprehensive Economic and Trade Agreement (CETA), Canada–Honduras Free Trade Agreement, Canada–Korea Free Trade Agreement, Canada–Panama Free Trade Agreement, Canada–Peru Free Trade Agreement, Canada–Ukraine Free Trade Agreement, Canada-United Kingdom Trade Continuity Agreement, World Trade Organization–Agreement on Government Procurement (WTO-GPA)Procurement Strategy for Indigenous Business (PSIB):
-  - Open competitive process.Solicitation Closing Date and Time:
-  - January 27, 2027, 2:00 PM EST.Contracting Authority:
+  - This bid solicitation is issued against, and is limited to holders of;
 
 
 ## IT infrastructure and operations
-### Fluke Products or equivalent  —  _Strong fit_
-- **Closes:** 2026-12-15T15:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *JX7025EA
-*N7025405
-- **Category:** *GD
-*SRVTGD
-- **Contact:** Oliver,Librada
-- **Reference:** SSC-26-00035664:T
-- **Why IT:** IT infrastructure and operations: network, network infrastructure
-- **Claude-fit signals:** + analysis, + report
-
-**Technical requirements (extracted):**
-  - Shared Services Canada (SSC) requires a Fluke Networks fiber optic testing solution capable of testing, certifying, and troubleshooting single-mode and multimode fiber infrastructure to support 10 Gbps uplink connectivity.
-  - The solution must provide accurate fault localization, fast OTDR testing, automated event analysis and Pass/Fail assessment, bidirectional testing, and integrated visual fault identification.
-  - It must also support Fluke Networks LinkWare PC for measurement analysis and reporting, including native .flw files and PDF exports, while meeting applicable ISO/IEC and TIA standards.The objective is to ensure reliable and efficient validation, maintenance, and certification of SSC&#39;s fiber optic network infrastructure.&nbsp;
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
-
 ### R217957 Jira  —  _Strong fit_
 - **Closes:** 2026-12-21T14:00:00
 - **Buyer:** Shared Services Canada
@@ -154,22 +130,29 @@ _CanadaBuys open tender notices · generated 2026-12-16_
   - &nbsp;&nbsp;&nbsp;343-990-2382InquiriesInquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
   - Bidders may submit their responses in either official language.NOTE:
 
-### open-architecture 4U 60-bay storage servers or equivalent  —  _Unlikely_
-- **Closes:** 2026-12-16T00:00:00
+### RFQ – Synology hardware for CRCC  —  _Possible fit_
+- **Closes:** 2027-01-05T12:00:00
 - **Buyer:** Shared Services Canada
-- **GSIN:** *N7020
+- **GSIN:** *N7025
 - **Category:** *GD
-- **Contact:** Gary ,Presley
-- **Reference:** SSC-26-00035649:T
-- **Why IT:** IT infrastructure and operations: server, storage; GSIN *N7020
-- **Claude-fit signals:** —
+- **Contact:** Ryma,Brahiti
+- **Reference:** SSC-26-00035270:T
+- **Why IT:** IT infrastructure and operations: storage; GSIN *N7025
+- **Claude-fit signals:** + research
 
 **Technical requirements (extracted):**
-  - open-architecture 4U 60-bay storage servers or equivalent
-  - SSC open-architecture 4U 60-bay storage servers or equivalent- Amendment 002
+  - Security Requirement:There are no security requirements.Contracting AuthorityName:
+  - SSC RFQ – Synology hardware for CRCC- Amendment 000
 
 **Business requirements (extracted):**
-  - _See full notice / attachments._
+  - NOTICE OF PROPOSED PROCUREMENT (NPP)ForHARDWARE – VOLUNTARY INDIGENOUS SET-ASIDE
+  - Reference Number:R000215897Solicitation Number:BPM026823Organization Name:Civilian Review and Complaints Commission for the RCMPSolicitation Date:December 16, 2026Closing Date:January 5, 2026 12:00 pm ESTAnticipated Start Date:January 29, 2027&nbsp;&nbsp;Estimated Delivery Date:February 28, 2027Estimated Level of Effort:Not applicableContract Duration:Five (5) yearsSolicitation Method:Competitive – Request for Quotation (RFQ)Applicable Trade Agreements:Not applicable Comprehensive Land Claim Agreement Applies:Not applicable Number of Contracts:1
+  - Requirement DetailsCivilian Review and Complaints Commission for the RCMP (CRCC) has a requirement for hardware and associated maintenance and support for a period of five (5) years, as detailed in the solicitation documents.This procurement is a voluntary set-aside under the federal government’s Procurement Strategy for Indigenous Business (PSIB).
+  - Only businesses that meet the eligibility requirements of the PSIB are eligible to submit a bid.
+  - Based on market research conducted using the Indigenous Business Directory (IBD) and applicable Modern Treaty business lists, the following suppliers have been identified and invited to submit a bid:
+  - Other businesses that meet the eligibility requirements of the Procurement Strategy for Indigenous Business (PSIB) are invited to submit a bid in accordance with the solicitation requirements.
+  - Tunde.Temidire@ssc-spc.gc.caInquiries:Inquiries regarding this requirement must be submitted to the Contracting Authority named above.
+  - Bids may be submitted in either official language.
 
 ### 2BP6-216315 - Secure Multifunction Desktop Network Printers for DND  —  _Unlikely_
 - **Closes:** 2026-12-22T14:00:00
@@ -187,6 +170,50 @@ _CanadaBuys open tender notices · generated 2026-12-16_
 
 **Business requirements (extracted):**
   - This Contract is for the supply and delivery of the products identified in Annex A.&nbsp;
+
+### NPP – S6242950- THS SA – One (1) Computer Application Support. Temporary Help Services against the Supply Arrangement for the National Capital Region.  —  _Unlikely_
+- **Closes:** 2026-12-29T13:00:00
+- **Published:** 2026-12-15
+- **Buyer:** Department of National Defence (DND)
+- **UNSPSC:** *Temporary personnel services
+- **Category:** *SRV
+- **Contact:** CFSGO-GTemporaryHelp-GSFCO-Gdaidetemporaire@forces.gc.ca
+- **Reference:** cb-969-49304196
+- **Why IT:** IT infrastructure and operations: computer application support, network
+- **Claude-fit signals:** —
+
+**Technical requirements (extracted):**
+  - I4C INFORMATION TECHNOLOGY CONSULTING INC 
+  - InfoMedia Systems Group, Inc.
+  - Integra Networks Corporation 
+  - Promaxis Systems Inc 
+  - Level of Security Requirement:
+  - Resource(s) Minimum Security Level Required is/are:
+
+**Business requirements (extracted):**
+  - The following SA Holders have been invited to submit a proposal:
+  - AZUR HUMAN RESOURCES LIMITED 
+  - Dare Human Resources Corporation 
+  - Department of National Defense (DND) has a requirement for Temporary Help Services and has issued a Request for Proposal to suppliers generated from CPSS who are qualified under the streams and categories listed above.
+
+### FDI Matchmaking Services for the Canada Investment Roadshow to India, May 9 to 14, 2027  —  _Unlikely_
+- **Closes:** 2026-12-29T11:00:00
+- **Published:** 2026-12-15
+- **Buyer:** Department of Foreign Affairs, Trade and Development (GAC)
+- **UNSPSC:** *Events management
+*Meeting planning services
+- **Category:** *SRV
+- **Contact:** internationalproposals@international.gc.ca
+- **Reference:** cb-107-91022391
+- **Why IT:** IT infrastructure and operations: network
+- **Claude-fit signals:** —
+
+**Technical requirements (extracted):**
+  - TGP, Global Affairs Canada (GAC)'s Investment Promotion Division requires the professional services of an experienced FDI lead generation and matchmaking service provider with strong expertise and established networks in the Indian market.
+  - Information and Communication Technologies (ICT)
+
+**Business requirements (extracted):**
+  - For more information, please refer to the Request for Proposals documents in the bidding details section.
 
 ### W2485 - PureStorage  —  _Unlikely_
 - **Closes:** 2026-12-30T14:00:00
@@ -239,26 +266,6 @@ _CanadaBuys open tender notices · generated 2026-12-16_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
-### Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board  —  _Possible fit_
-- **Closes:** 2026-12-15T14:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7010126
-- **Category:** *GD
-- **Contact:** Emily,Meas
-- **Reference:** SSC-26-00035659:T
-- **Why IT:** GSIN *N7010126
-- **Claude-fit signals:** + writing
-
-**Technical requirements (extracted):**
-  - &nbsp;Security Requirements:
-
-**Business requirements (extracted):**
-  - 10 business days (12/02/2026 to 12/15/2026) Description of Requirement:Department of National Film Board has a requirement for a quantity of 6 x Mac Studio and 2 Mac mini with Applecare + or equivalent as per the List of Deliverables in the request for Quotation.Delivery Destination Area:&nbsp;
-  - 40 federal government working days from contract award.
-  - N/AThe Crown retains the right to negotiate with suppliers on any procurement.The responsive bid with the lowest evaluated price will be recommended for award of a contract.To access the solicitation and submit your bid click the following link:
-  - https://supplier-fournisseur-sscp2pspc.ssc-spc.gc.ca/page.aspx/en/usr/login&nbsp;Documents may be submitted in either official language of Canada.All enquiries related to this solicitation must be addressed in writing to:Emily Meas1-343-990-2635Procurement Officer Shared Services Canada 270 Albert Street, 9th floorOttawa, Ontario K1P 5G8Email:
-  - SSC Apple MacStudio Z1U5 and Apple Mac mini Z1UD with Applecare+ warranty or equivalent for National Film Board- Amendment 001
-
 ### Local Internet Access Services (LIAS)  —  _Unlikely_
 - **Closes:** 2065-04-27T09:15:00
 - **Buyer:** Shared Services Canada
@@ -282,6 +289,68 @@ _CanadaBuys open tender notices · generated 2026-12-16_
   - Suppliers must be registered and logged into P2P in order to submit a response.
   - Registering for an account will allow vendors to view, respond, bid, invoice, and manage opportunities with SSC.
   - Resources are available to assist your business with account setup and support.
+
+
+## Software and application development
+### NOTICE OF PROPOSED PROCUREMENT (NPP)  —  _Strong fit_
+- **Closes:** 2027-01-07T14:00:00
+- **Published:** 2026-12-15
+- **Buyer:** Library and Archives of Canada (LAC)
+- **UNSPSC:** *Information technology consultation services
+*Information technology IT management services
+- **Category:** *SRV
+- **Contact:** receptiondesoumission-bidreceiving@bac-lac.gc.ca
+- **Reference:** cb-121-49993732
+- **Why IT:** Software and application development: developer, programmer; UNSPSC/category *Information technology consultation services
+*Information technology IT managem
+- **Claude-fit signals:** + analysis, + document, + writing
+
+**Technical requirements (extracted):**
+  - TASK BASED INFORMATICS PROFESSIONAL SERVICES (TBIPS)
+  - Programmer/software developer
+  - ?	Locus Systems Inc.
+  - ?	Prologic Systems Ltd.
+  - The objective of this contract is to procure professional services to support Library and Archives Canada (LAC) in the analysis, development and maintenance of solutions built on Microsoft Dynamics 365 and the Power Platform (A.6.
+  - Programmer/software developer).
+  - There are security requirements associated with this requirement.
+  - For additional information, consult Part 6
+  - Security, Financial and Other Requirements, and Part 7 – Resulting Contract Clauses.
+  - Level of Security Requirement:
+  - Security Requirement:
+  - Minimum Corporate Security Required:
+
+**Business requirements (extracted):**
+  - The requirement is intended to result in the award of one (1) contract.
+  - The following SA Holders have been invited to submit a proposal:
+  - The contractor’s resource will help bring LAC’s first customer relationship management (CRM) solutions into production, speed up the delivery of new solutions, and support the move of existing services to the Dynamics 365 environment.
+  - Throughout the contract, the contractor’s resource will work alongside LAC staff, providing mentoring and knowledge transfer to ensure internal teams can develop, maintain and evolve the solution independently after the contract ends.
+  - Please note that SA Holders do not need to have the required clearance to submit a bid.
+  - For more information on personnel and organization security screening or security clauses, Bidders should refer to the Contract Security Program of Public Works and Government Services Canada (http://www.tpsgc-pwgsc.gc.ca/esc-src/introduction-eng.html) website.
+  - Applicable Trade Agreements:
+  - ?	Canadian Free Trade Agreement (CFTA)
+  - ?	Canada–Chile Free Trade Agreement
+  - ?	Canada–Colombia Free Trade Agreement
+  - ?	Canada–European Union Comprehensive Economic and Trade Agreement (CETA)
+  - ?	Canada–Honduras Free Trade Agreement
+
+### Monitoring and Evaluation Services for International Assistance Programming  —  _Possible fit_
+- **Closes:** 2027-01-31T14:00:00
+- **Published:** 2026-12-15
+- **Buyer:** Department of Foreign Affairs, Trade and Development (GAC)
+- **UNSPSC:** *Development assistance
+- **Category:** *SRV
+- **Contact:** cmd.policy@international.gc.ca
+- **Reference:** cb-26-13080406
+- **Why IT:** Software and application development: programming
+- **Claude-fit signals:** + evaluation
+
+**Technical requirements (extracted):**
+  - _See full notice / attachments._
+
+**Business requirements (extracted):**
+  - The Department of Foreign Affairs, Trade and Development (DFATD), operating as Global Affairs Canada (GAC), requires access to qualified suppliers capable of providing professional Monitoring and Evaluation (M&E) services in support of Canada's International Assistance programming.
+  - Evaluation Services (see Section 4.2 below) 
+  - The issuance of an SA does not constitute a contract and does not guarantee work, revenue, or a minimum number of solicitations.
 
 
 ## Software licensing
