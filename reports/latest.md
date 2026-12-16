@@ -1,9 +1,37 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-15_
+_CanadaBuys open tender notices · generated 2026-12-16_
 
-**14** open IT opportunities published in the last 1 day(s). Scanned 988 open notices (201 strict IT matches).
+**15** open IT opportunities published in the last 1 day(s). Scanned 990 open notices (201 strict IT matches).
 
 ## Cloud, data and analytics
+### VMware Cloud Foundation for CATSA  —  _Strong fit_
+- **Closes:** 2026-12-21T14:00:00
+- **Buyer:** Shared Services Canada
+- **GSIN:** *N7030AG
+- **Category:** *GD
+- **Contact:** John Ford,Robert
+- **Reference:** SSC-26-00035607:T
+- **Why IT:** Cloud, data and analytics: cloud; GSIN *N7030AG
+- **Claude-fit signals:** + document, + evaluation, + spreadsheet
+
+**Technical requirements (extracted):**
+  - Canadian Air Transport Security AuthoritySolicitation Date:December 14, 2026Closing Date:
+  - Requirement DescriptionCanadian Air Transport Security Authority has a requirement for the procurement of VMware Cloud Foundation.
+  - This Request for Quote is issued pursuant to Software Licensing Supply Arrangement (SLSA) # EN578-232335/066/SMS.Tendering Procedure:
+  - &nbsp;VMware Cloud FoundationLicense type:
+  - 1Security RequirementNoneContracting AuthorityName:
+  - Software Licensing Supply Arrangement (SLSA) RFSA [L&#39;arrangement en mati&#232;re d&#39;approvisionnement portant sur l&#39;achat de licences de logiciels]SSC VMware Cloud Foundation for CATSA- Amendment 000
+
+**Business requirements (extracted):**
+  - The following Supply Arrangement Holders and Class-1 Resellers have been invited to submit a proposal:
+  - Only suppliers who are pre-qualified and have been issued a supply arrangement are eligible to bid.
+  - Non-SA holders cannot be awarded a contract unless and until the Supply Arrangement Authority (SAA) has issued a Supply Arrangement to that supplier for the products and/or services contained in the bid.
+  - Canada is not required to delay the award of a resulting contract pending the evaluation of an arrangement and issuance of a Supply Arrangement by the Supply Arrangement Authority.Requirement Details&nbsp;:Product:
+  - &nbsp;&nbsp;&nbsp;&nbsp;2312Contract duration:
+  - 15 monthsPlanned number of contracts:
+  - InquiriesInquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
+  - Bidders may submit their responses in either official language.NOTE:
+
 ### BPM026968 - Containerized HPC and AI Module for the NRC  —  _Possible fit_
 - **Closes:** 2027-01-27T14:00:00
 - **Buyer:** Shared Services Canada
@@ -28,7 +56,7 @@ _CanadaBuys open tender notices · generated 2026-12-15_
 
 ## IT infrastructure and operations
 ### Fluke Products or equivalent  —  _Strong fit_
-- **Closes:** 2026-12-15T00:00:00
+- **Closes:** 2026-12-15T15:00:00
 - **Buyer:** Shared Services Canada
 - **GSIN:** *JX7025EA
 *N7025405
@@ -176,6 +204,23 @@ _CanadaBuys open tender notices · generated 2026-12-15_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
+### 2BP6-216795 - Secure Multifunction Desktop Network Printers for DND  —  _Unlikely_
+- **Closes:** 2027-01-06T14:00:00
+- **Buyer:** Shared Services Canada
+- **GSIN:** *JX7025AJ
+- **Category:** *SRVTGD
+- **Contact:** Channary,Luy
+- **Reference:** SSC-26-00035800:T
+- **Why IT:** IT infrastructure and operations: network
+- **Claude-fit signals:** - supply and deliver
+
+**Technical requirements (extracted):**
+  - The Department of National Defence has a requirement for seven (7) secure multifunction desktop network printers.
+  - Secure Multifunction Desktop Network Printers for DND- Amendment 000
+
+**Business requirements (extracted):**
+  - This Contract is for the supply and delivery of the products identified in Annex A.&nbsp;
+
 
 ## Other IT
 ### GCITSM NextGen - What We Heard Report - BPM025298  —  _Strong fit_
@@ -240,36 +285,6 @@ _CanadaBuys open tender notices · generated 2026-12-15_
 
 
 ## Software licensing
-### HIP RedHat Renewal for IRCC  —  _Strong fit_
-- **Closes:** 2026-12-14T14:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7030
-- **Category:** *GD
-- **Contact:** Billel,Abbas
-- **Reference:** SSC-26-00035641:T
-- **Why IT:** Software licensing: adp software, software licensing; GSIN *N7030
-- **Claude-fit signals:** + document, + evaluation
-
-**Technical requirements (extracted):**
-  - 35641&nbsp;Organization Name:Immigration, Refugees and Citizenship CanadaSolicitation Date:2026-12-01Closing Date:2026-12-14 at 14:00 Eastern Time (EST)
-  - Requirement DescriptionImmigration, Refugees and Citizenship Canada has a requirement for one (01) year renewal of Red Hat OpenShift Container Platform, Application Foundations and Developer Hub subscriptions, including associated support.
-  - This Request for Quote is issued pursuant to Software Licensing Supply Arrangement (SLSA) # EN578-232335/078/SMS.Tendering Procedure:
-  - Unilogik Systems Inc.
-  - 1&nbsp;Security Requirement
-  - Software Licensing Supply Arrangement (SLSA) RFSA [L&#39;arrangement en mati&#232;re d&#39;approvisionnement portant sur l&#39;achat de licences de logiciels]
-
-**Business requirements (extracted):**
-  - AMD001:&nbsp;Resellers on the SLSA list who could not be added to the P2P event due to technical issues will now be able to add themselves and submit their bids directly through P2P.NOTICE OF PROPOSED PROCUREMENT (NPP)
-  - Selective tenderingThe following Supply Arrangement Holders and Class-1 Resellers have been invited to submit a proposal:
-  - Only suppliers who are pre-qualified and have been issued a supply arrangement are eligible to bid.
-  - Non-SA holders cannot be awarded a contract unless and until the Supply Arrangement Authority (SAA) has issued a Supply Arrangement to that supplier for the products and/or services contained in the bid.
-  - Canada is not required to delay the award of a resulting contract pending the evaluation of an arrangement and issuance of a Supply Arrangement by the Supply Arrangement Authority.Requirement Details&nbsp;:Product:
-  - As per the table 1 of the RFQContract duration:
-  - From December 17, 2026 up to and including December 16, 2027.Planned number of contracts:
-  - Contracting Authority
-  - Inquiries regarding this requirement must be directed to the Contracting Authority named above.The RFQ document will be sent directly to the eligible SLSA SA Holder and Class 1 Resellers listed for the product in Annex G of the SLSA Catalogue.Canada retains the right to negotiate with any supplier on any procurement.
-  - Bidders may submit their responses in either official language.NOTE:
-
 ### Red Hat Enterprise Linux for DND  —  _Possible fit_
 - **Closes:** 2026-12-17T02:00:00
 - **Buyer:** Shared Services Canada
