@@ -1,82 +1,81 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-17_
+_CanadaBuys open tender notices · generated 2026-12-18_
 
-**6** open IT opportunities published in the last 1 day(s). Scanned 974 open notices (189 strict IT matches).
+**7** open IT opportunities published in the last 1 day(s). Scanned 978 open notices (189 strict IT matches).
 
 ## Cloud, data and analytics
-### Energy-Market Analysis Services  —  _Possible fit_
-- **Closes:** 2027-01-19T15:00:00
-- **Published:** 2026-12-16
-- **Buyer:** Canada Energy Regulator (CER)
-- **UNSPSC:** *Database information retrieval
-*Online database information retrieval service
+### NPP-TBIPS C.3. Information technology security threat and risk assessment and certification and accreditation analyst.  —  _Unlikely_
+- **Closes:** 2027-01-08T14:00:00
+- **Published:** 2026-12-17
+- **Buyer:** Natural Sciences and Engineering Research Council (NSERC)
+- **UNSPSC:** *Cloud-based protection or security software
+*Cloud-based data access and sharing software
 - **Category:** *SRV
-- **Contact:** Ngan.Loi@cer-rec.gc.ca
-- **Reference:** cb-726-23486921
-- **Why IT:** Cloud, data and analytics: database
-- **Claude-fit signals:** + analysis, + dataset, + report, + research, + writing, - in-person
+- **Contact:** Tenders@nserc-crsng.gc.ca
+- **Reference:** cb-374-11105376
+- **Why IT:** Cloud, data and analytics: cloud; UNSPSC/category *Cloud-based protection or security software
+*Cloud-based data access and sharin
+- **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
-  - The Canada Energy Regulator (CER) requires subscription-based energy-market research and intelligence services that provide qualitative and quantitative analysis for use in the CER’s Energy Information work.
+  - Tri-agency has a requirement for the Security Assessment and Authorization (SA&A) of their planned implementation of a Microsoft Dynamics 365 (D365) Grants Management solution in the NSERC/SSHRC Cloud tenant.
 
 **Business requirements (extracted):**
-  - BIDS RECEIVED BY EMAIL WILL BE ACCEPTED AS OFFICIAL.
-  - CANADA ENERGY REGULATOR IS NOT CURRENTLY ACCEPTING BIDS VIA SAP ARIBA, YOU MUST SUBMIT YOUR BID VIA EMAIL AS INDICATED IN THE SOLICITATION DOCUMENT.
-  - BIDS RECEIVED IN-PERSON OR BY COURIER WILL NOT BE ACCEPTED.
-  - The only acceptable email address for responses to the bid solicitation is proposals.propositions@cer-rec.gc.ca .
-  - Bids submitted by email directly to the Contracting Authority or to any email address other than proposals.propositions@cer-rec.gc.ca will not be accepted.
-  - The Bidder is responsible for any failure attributable to the transmission or receipt of the emailed bid due to file size.
-  - The Bidder should be cognisant of the size of the email as a whole, and not only the attachments.
-  - If the email size is too large, the Bidder should send the bid in multiple emails properly labeled with the solicitation number, project name, and indicate how many emails are included (ex.
-  - Emails with links to bid documents will not be accepted.
-  - Bid documents must be sent as email attachments.
-  - PERIOD OF CONTRACT
-  - The contract is for the period from March 1, 2027, to February 29, 2028, with options to extend the Contract by up to two (2) additional 1-year periods under the same terms and conditions.
+  - _See full notice / attachments._
 
 
 ## IT infrastructure and operations
-### RFQ – Synology hardware for CRCC  —  _Possible fit_
-- **Closes:** 2027-01-05T12:00:00
-- **Published:** 2026-12-16
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7025
-- **Category:** *GD
-- **Contact:** Ryma,Brahiti
-- **Reference:** SSC-26-00035270:T
-- **Why IT:** IT infrastructure and operations: storage; GSIN *N7025
-- **Claude-fit signals:** + research
+### Safety Training - Fall Protection  —  _Possible fit_
+- **Closes:** 2027-01-13T14:00:00
+- **Published:** 2026-12-17
+- **Buyer:** Correctional Service of Canada (CSC)
+- **UNSPSC:** *Vocational training
+- **Category:** *SRV
+- **Contact:** aimee.legault@csc-scc.gc.ca
+- **Reference:** cb-190-27995900
+- **Why IT:** IT infrastructure and operations: storage
+- **Claude-fit signals:** + classification, + document, + documentation, + evaluation, + training material, + writing, - on site
 
 **Technical requirements (extracted):**
-  - Security Requirement:There are no security requirements.Contracting AuthorityName:
-  - SSC RFQ – Synology hardware for CRCC- Amendment 000
+  - Additional information on the Indigenous Business Directory is available at the following link:
+  - Security Requirements:
+  - This contract includes security requirements.
+  - The Correctional Service Canada has a requirement to facilitate reintegration of offenders to the community that includes supporting opportunities for obtaining employment, by providing vocational training programs.
+  - d)	At each location, where available, sufficient storage space and access (depending on site protocols) to store all the materials and necessary equipment for the duration of each course.
+  - Security Classification:
+  - Medium Security Facility and Minimum Security Facility
+  - Minimum Security Facility
 
 **Business requirements (extracted):**
-  - NOTICE OF PROPOSED PROCUREMENT (NPP)ForHARDWARE – VOLUNTARY INDIGENOUS SET-ASIDE
-  - Reference Number:R000215897Solicitation Number:BPM026823Organization Name:Civilian Review and Complaints Commission for the RCMPSolicitation Date:December 16, 2026Closing Date:January 5, 2026 12:00 pm ESTAnticipated Start Date:January 29, 2027&nbsp;&nbsp;Estimated Delivery Date:February 28, 2027Estimated Level of Effort:Not applicableContract Duration:Five (5) yearsSolicitation Method:Competitive – Request for Quotation (RFQ)Applicable Trade Agreements:Not applicable Comprehensive Land Claim Agreement Applies:Not applicable Number of Contracts:1
-  - Requirement DetailsCivilian Review and Complaints Commission for the RCMP (CRCC) has a requirement for hardware and associated maintenance and support for a period of five (5) years, as detailed in the solicitation documents.This procurement is a voluntary set-aside under the federal government’s Procurement Strategy for Indigenous Business (PSIB).
-  - Only businesses that meet the eligibility requirements of the PSIB are eligible to submit a bid.
-  - Based on market research conducted using the Indigenous Business Directory (IBD) and applicable Modern Treaty business lists, the following suppliers have been identified and invited to submit a bid:
-  - Other businesses that meet the eligibility requirements of the Procurement Strategy for Indigenous Business (PSIB) are invited to submit a bid in accordance with the solicitation requirements.
-  - Tunde.Temidire@ssc-spc.gc.caInquiries:Inquiries regarding this requirement must be submitted to the Contracting Authority named above.
-  - Bids may be submitted in either official language.
+  - Trade agreement:
+  - This procurement is not subject to any trade agreement.
+  - lowest priced compliant bid
+  - Set-aside under the Procurement Strategy for Indigenous Business:
+  - This procurement is open to both Indigenous and non-Indigenous businesses.
+  - However, suppliers are to note that this requirement is subject to a preference for Indigenous suppliers and will be set-aside under the federal government Procurement Strategy for Indigenous Business (PSIB) if Canada receives two or more responsive bids from Indigenous businesses who meet the requirements of the PSIB.
+  - Indigenous businesses that have not already registered in the Indigenous Services Canada (ISC) Indigenous Business Directory should do so.
+  - It is important to ensure that vocational training recognized by third parties leads to certifications and is relevant community employment to the labour market and community employment.
+  - To provide, upon request, full day Fall Protection training leading to certification to groups of male and female offenders at the institutions listed in the Location of Work.
+  - Upon successful completion of the course, the Contractor must provide certificates to the successful participants.
+  - CSC may award up to two (2) contracts as a result of this Request for Proposal (RFP), one (1) contract per STREAM.
+  - Bidders may submit a proposal for one (1) or both STREAMS.
 
-### Carbon Capture and Storage Maximum Deployment Rate  —  _Unlikely_
-- **Closes:** 2027-01-08T14:00:00
-- **Published:** 2026-12-16
-- **Buyer:** Department of the Environment (ECCC )
-- **UNSPSC:** *Environmental control systems
-*Environmental economics advisory services
+### W2485 - CERIO  —  _Unlikely_
+- **Closes:** 2027-01-06T14:00:00
+- **Published:** 2026-12-18
+- **Buyer:** Shared Services Canada
+- **GSIN:** *AJ212516
 - **Category:** *SRV
-- **Contact:** Miho.Tomori@ec.gc.ca
-- **Reference:** cb-501-49707933
-- **Why IT:** IT infrastructure and operations: storage
+- **Contact:** Gary ,Presley
+- **Reference:** SSC-26-00035853:T
+- **Why IT:** IT infrastructure and operations: network
 - **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
   - _See full notice / attachments._
 
 **Business requirements (extracted):**
-  - Environment and Climate Change Canada requires the services of a supplier to carry out advanced economic modelling to establish the maximum  deployment rate of Carbon Capture and Storage (CCS) technology onto power plants in Alberta and Saskatchewan, under the relevant conditions and constraints anticipated during the periods 2026–2035 and 2035–2045, as detailed in the annexed Statement of Work in the bid solicitation.
+  - _See full notice / attachments._
 
 
 ## Other IT
@@ -121,23 +120,65 @@ _CanadaBuys open tender notices · generated 2026-12-17_
   - Resources are available to assist your business with account setup and support.
 
 
-## Software licensing
-### Blockchain RFP for CRA  —  _Unlikely_
-- **Closes:** 2026-12-18T16:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *N7030
-- **Category:** *GD
-- **Contact:** Dmitry,Bykh
-- **Reference:** SSC-26-00035469:T
-- **Why IT:** Software licensing: adp software; GSIN *N7030
-- **Claude-fit signals:** —
+## Software and application development
+### Health Canada’s Digital Transformation Strategy – Pillar 2B – Enterprise External Portal  —  _Strong fit_
+- **Closes:** 2027-01-15T14:00:00
+- **Published:** 2026-12-17
+- **Buyer:** Department of Health (HC)
+- **UNSPSC:** *Information technology consultation services
+*Computer services
+- **Category:** *SRV
+- **Contact:** ahmad.omary@hc-sc.gc.ca
+- **Reference:** cb-859-82927000
+- **Why IT:** Software and application development: developer, programmer; UNSPSC/category *Information technology consultation services
+*Computer services
+- **Claude-fit signals:** + document, + writing
 
 **Technical requirements (extracted):**
-  - _See full notice / attachments._
+  - TASK BASED INFORMATICS PROFESSIONAL SERVICES (TBIPS)
+  - RFP Bidding Information:
+  - National Capital Region
+  - A.6 Programmer / Software Developer, Level 3
+  - C.7 IT Security Design Specialist
+  - I.4 Database Modeler / Information Management Modeler, Level 3
+  - I.5 Information Management Architect, Level 3
+  - CGI Information Systems and Management Consultants Inc.
+  - I4C INFORMATION TECHNOLOGY CONSULTING INC
+  - ISM Information Systems Management Corporation IN JOINT VENTURE
+  - Mindwire Systems Ltd.
+  - MINDWIRE SYSTEMS LTD., Akkada Professional Services inc., HubSpoke Inc., in Joint Venture
 
 **Business requirements (extracted):**
-  - November 17, 2026This Request for Proposal (RFP) is for the Blockchain Procurement for Canada Revenue Agency.
-  - Bidders are invited to respond in accordance with the terms and conditions of this RFP.&nbsp;&nbsp;Thank you,Dmitry Bykhdmitry.bykh@ssc-spc.gc.ca
+  - RFP documents will not be emailed directly by the Contracting Authority to the Qualified Supply Arrangement Holders who are being invited or request to be invited to bid on this requirement.
+  - Instead, all documents for this Request for Proposal (RFP) are available to download in Word format, on CanadaBuys, in both official languages, under the Bidding Details tab of this NPP.
+  - All Questions & Answers (Q&A), including any resulting RFP amendments, will be uploaded directly to CanadaBuys as they become available and will NOT be emailed directly to any Bidders.
+  - It is the responsibility of the Bidder to monitor the tender notice on CANADABUYS.CANADA.CA for any activity such as RFP amendments, Q&A’s or bid extensions.
+  - Documents may be submitted in either official language.
+  - The requirement is intended to result in the award of one (1) contract.
+  - The following SA Holders have been invited to submit a proposal:
+  - Please note that SA Holders do not need to have the required clearance to submit a bid.
+  - For more information on personnel and organization security screening or security clauses, Bidders should refer to the Contract Security Program of Public Works and Government Services Canada (http://www.tpsgc-pwgsc.gc.ca/esc-src/introduction-eng.html) website.
+  - Applicable Trade Agreements:
+  - The requirement is subject to the provisions of the World Trade Organization Agreement on Government Procurement (WTO-AGP), the Canada-Chile Free Trade Agreement (CCFTA), the Canada-Peru Free Trade Agreement (CPFTA), the Canada-Colombia Free Trade Agreement (CColFTA), the Canada-Panama Free Trade Agreement (CPanFTA), the Canada-Honduras Free-Trade Agreement, the Canada-European Union Comprehensive Economic and Trade Agreement (CETA), the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), the Canadian Free Trade Agreement (CFTA), the Canada-Ukraine Free Trade Agreement (CUFTA), the Agreement on Trade Continuity between Canada and the United Kingdom of Great Britain and Northern Ireland and the Canada-Korea Free Trade Agreement (CKFTA).
+  - Proposed period of contract:
+
+### W7701-278145 Development of tools for analyzing spatial and hyperspectral data from UV to infrared  —  _Strong fit_
+[Full notice](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110034005?anId=ANONYMOUS)
+- **Closes:** 2027-01-27T14:00:00
+- **Published:** 2026-12-17
+- **Buyer:** Department of Public Works and Government Services (PSPC)
+- **UNSPSC:** *Application or technology research and development service
+- **Category:** *SRV
+- **Contact:** josee.roy@tpsgc-pwgsc.gc.ca
+- **Reference:** WS5869707670-Doc6033515641
+- **Why IT:** Software and application development: software development, technology research and development; UNSPSC/category *Application or technology research and development service
+- **Claude-fit signals:** + analysis, + evaluation, + research
+
+**Technical requirements (extracted):**
+  - Public Services and Procurement Canada (PSPC) on behalf of Defence Research and Development Canada (DRDC), is issuing this Solicitation of Offers for the acquisition of specialized modelling, simulation and software development services in support of research, development, analysis and evaluation of military systems and capabilities  in Valcartier Research Center (VRC), as detailed in Annex Statement of Work.
+
+**Business requirements (extracted):**
+  - _See full notice / attachments._
 
 
 
