@@ -1,64 +1,100 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-18_
+_CanadaBuys open tender notices · generated 2026-12-19_
 
-**7** open IT opportunities published in the last 1 day(s). Scanned 978 open notices (189 strict IT matches).
+**6** open IT opportunities published in the last 1 day(s). Scanned 956 open notices (184 strict IT matches).
 
 ## Cloud, data and analytics
-### NPP-TBIPS C.3. Information technology security threat and risk assessment and certification and accreditation analyst.  —  _Unlikely_
+### RFI for Candidate Management Platforms for Public Service Commission  —  _Unlikely_
 - **Closes:** 2027-01-08T14:00:00
-- **Published:** 2026-12-17
-- **Buyer:** Natural Sciences and Engineering Research Council (NSERC)
-- **UNSPSC:** *Cloud-based protection or security software
-*Cloud-based data access and sharing software
+- **Published:** 2026-12-18
+- **Buyer:** Department of Public Works and Government Services (PSPC)
+- **UNSPSC:** *Cloud-based software as a service
 - **Category:** *SRV
-- **Contact:** Tenders@nserc-crsng.gc.ca
-- **Reference:** cb-374-11105376
-- **Why IT:** Cloud, data and analytics: cloud; UNSPSC/category *Cloud-based protection or security software
-*Cloud-based data access and sharin
+- **Contact:** katie.pizzuto@tpsgc-pwgsc.gc.ca
+- **Reference:** WS6029042075-Doc6029078888
+- **Why IT:** Cloud, data and analytics: cloud; UNSPSC/category *Cloud-based software as a service
 - **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
-  - Tri-agency has a requirement for the Security Assessment and Authorization (SA&A) of their planned implementation of a Microsoft Dynamics 365 (D365) Grants Management solution in the NSERC/SSHRC Cloud tenant.
+  - RFI for Candidate Management Platforms for Public Service Commission
 
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
-
-## IT infrastructure and operations
-### Safety Training - Fall Protection  —  _Possible fit_
-- **Closes:** 2027-01-13T14:00:00
-- **Published:** 2026-12-17
-- **Buyer:** Correctional Service of Canada (CSC)
-- **UNSPSC:** *Vocational training
+### TBIPS - Department of Foreign Affairs Trade and Development – Security professional services to support Information Technology (IT) projects  —  _Unlikely_
+- **Closes:** 2027-01-12T14:00:00
+- **Published:** 2026-12-18
+- **Buyer:** Department of Foreign Affairs, Trade and Development (GAC)
+- **UNSPSC:** *Information technology consultation services
 - **Category:** *SRV
-- **Contact:** aimee.legault@csc-scc.gc.ca
-- **Reference:** cb-190-27995900
-- **Why IT:** IT infrastructure and operations: storage
-- **Claude-fit signals:** + classification, + document, + documentation, + evaluation, + training material, + writing, - on site
+- **Contact:** betty.woodman@international.gc.ca
+- **Reference:** cb-988-1367500
+- **Why IT:** Cloud, data and analytics: cloud, iaas; UNSPSC/category *Information technology consultation services
+- **Claude-fit signals:** —
 
 **Technical requirements (extracted):**
-  - Additional information on the Indigenous Business Directory is available at the following link:
-  - Security Requirements:
-  - This contract includes security requirements.
-  - The Correctional Service Canada has a requirement to facilitate reintegration of offenders to the community that includes supporting opportunities for obtaining employment, by providing vocational training programs.
-  - d)	At each location, where available, sufficient storage space and access (depending on site protocols) to store all the materials and necessary equipment for the duration of each course.
-  - Security Classification:
-  - Medium Security Facility and Minimum Security Facility
-  - Minimum Security Facility
+  - TASK BASED INFORMATICS PROFESSIONAL SERVICES (TBIPS)
+  - Department of Foreign Affairs Trade and Development – Security professional services to support Information Technology (IT) projects
+  - This requirement is open only to those TBIPS Supply Arrangement Holders who qualified under Tier 1 for services in the National Capital Region for the following categories
+  - C.7 – IT Security Design Specialist Level 3
+  - DBHS Security Consulting Inc  
+  - EMINENT SYSTEMS INC.
+  - Prologic Systems Ltd.
+  - RHEA INC., I4C INFORMATION TECHNOLOGY CONSULTING INC., in Joint Venture  
+  - SYSTEMS ULC  
+  - TEKSYSTEMS CANADA CORP./SOCIÉTÉ TEKSYSTEMS CANADA;
+  - TEKSYSTEMS GLOBAL SERVICES CORP.
+  - The Department of Foreign Affairs, Trade and Development (DFATD) requires IT Security Design Specialist services in the National Capital Region (NCR) for the projects assigned to Cyber Security-.
 
 **Business requirements (extracted):**
-  - Trade agreement:
-  - This procurement is not subject to any trade agreement.
-  - lowest priced compliant bid
-  - Set-aside under the Procurement Strategy for Indigenous Business:
-  - This procurement is open to both Indigenous and non-Indigenous businesses.
-  - However, suppliers are to note that this requirement is subject to a preference for Indigenous suppliers and will be set-aside under the federal government Procurement Strategy for Indigenous Business (PSIB) if Canada receives two or more responsive bids from Indigenous businesses who meet the requirements of the PSIB.
-  - Indigenous businesses that have not already registered in the Indigenous Services Canada (ISC) Indigenous Business Directory should do so.
-  - It is important to ensure that vocational training recognized by third parties leads to certifications and is relevant community employment to the labour market and community employment.
-  - To provide, upon request, full day Fall Protection training leading to certification to groups of male and female offenders at the institutions listed in the Location of Work.
-  - Upon successful completion of the course, the Contractor must provide certificates to the successful participants.
-  - CSC may award up to two (2) contracts as a result of this Request for Proposal (RFP), one (1) contract per STREAM.
-  - Bidders may submit a proposal for one (1) or both STREAMS.
+  - Reference Number:
+  - 2026-12-18	Closing Date:
+  - Estimated number of days = 3,300 for a total of 5 resources
+  - Contract Duration:
+  - The contract period will be for an estimated thirty-six months from the date of contract 
+  - No	Number of Contracts:
+  - Applicable Trade Agreements:
+  - The Canadian Free Trade Agreement (CFTA)
+  - The Canada-Chile Free Trade Agreement (CCFTA),
+  - The Canada-Columbia Free Trade Agreement (CColFTA),
+  - Canada-European Union Comprehensive Economic and Trade Agreement (CETA)
+  - Canada-Honduras Free Trade Agreement (CHFTA)
+
+
+## IT infrastructure and operations
+### Technical Assessment and Cost-Benefit Analysis on Fuel Storage Tank Systems Life Cycle (Installation, Maintenance and Removal)  —  _Possible fit_
+- **Closes:** 2027-01-18T14:00:00
+- **Published:** 2026-12-18
+- **Buyer:** Department of the Environment (ECCC )
+- **UNSPSC:** *Environmental economics advisory services
+*Corporate objectives or policy development
+*Professional engineering services
+- **Category:** *SRV
+- **Contact:** garvin.suepaul@ec.gc.ca
+- **Reference:** cb-967-90887605
+- **Why IT:** IT infrastructure and operations: storage
+- **Claude-fit signals:** + analysis, + classification, - installation
+
+**Technical requirements (extracted):**
+  - Canada is seeking offers from Offerors to provide a Technical Assessment and Cost-Benefit Analysis on Fuel Storage Tank Systems Life Cycle (Installation, Maintenance and Removal) to Environment and Climate Change Canada (ECCC) as described in Annex Statement of Work.
+  - The technical assessment and cost-benefit analysis will evaluate various options for the installation, maintenance, and decommissioning of storage tank systems and how they align with current industry practices in Canada.
+  - The Contractor must assess the most common and practical procedures currently used in the industry for the installation, maintenance, including leak detection options, and decommissioning of various types of storage tank systems located in Canada.
+  - Fuel Storage Tank System Technician
+  - Fuel Storage Tank Systems Compliance Specialist
+  - The proposed resource titles (resource categories) in mandatory and point-rated technical criteria are descriptive labels intended solely to indicate the nature of the expertise required.
+
+**Business requirements (extracted):**
+  - Reissuance of a Request for Proposals.
+  - This Request for Proposal supersedes and replaces Request for Proposal No.
+  - 5000089014 with a closing of October 2, 2026 at 2:00 PM EDT
+  - The analysis must identify associated environmental impacts, resource requirements, benefits, challenges, and operational and policy risks such as regulatory misalignment, compliance barriers, or unintended socioeconomic consequences that go beyond environmental considerations.
+  - The Contractor must review applicable requirements under the National Fire Code of Canada (NFCC), CSA B139 Installation Code for Oil-Burning Equipment, the CCME Code of Practice, and any other authority having jurisdiction (AHJ) with best requirements for protecting against fuel contamination.
+  - The period of the Contract is from date of Contract (est.
+  - Resource Categories
+  - The resource categories (roles)* required are as follows:
+  - Licenced Professional Engineer
+  - As part of its proposed Project Team, the Offeror can propose the same resource for any of the resource categories required, with the exception that the Licenced Professional Engineer cannot be the same proposed resource as the Fuel Storage Tank System Technician.
+  - They do not represent formal occupational classifications or restrict the number of resources proposed, the allocation of responsibilities, or the manner in which an Offeror structures its Project Team.
 
 ### W2485 - CERIO  —  _Unlikely_
 - **Closes:** 2027-01-06T14:00:00
@@ -77,108 +113,64 @@ _CanadaBuys open tender notices · generated 2026-12-18_
 **Business requirements (extracted):**
   - _See full notice / attachments._
 
+### W0123-25CM03-A RFP Liquid Aviator’s Breathing Oxygen for CFB 5 Wing Goose Bay  —  _Unlikely_
+[Full notice](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110034564?anId=ANONYMOUS)
+- **Closes:** 2027-02-02T14:00:00
+- **Published:** 2026-12-18
+- **Buyer:** Department of Public Works and Government Services (PSPC)
+- **UNSPSC:** *Oxygen O
+- **Category:** *GD
+- **Contact:** bobbi.macleod@tpsgc-pwgsc.gc.ca
+- **Reference:** WS6040566785-Doc6041565567
+- **Why IT:** IT infrastructure and operations: storage
+- **Claude-fit signals:** - installation, - on-site, - supply and deliver
+
+**Technical requirements (extracted):**
+  - The Department of National Defence (DND), Canadian Forces Base (CFB) Goose Bay, 5 Wing, has a requirement for the supply and delivery of liquid Aviator’s Breathing Oxygen (ABO), as well as the provision, installation, operation, and management of contractor owned on-site storage tanks for liquid oxygen (LOX) and including all associated systems, as detailed in Annex Statement of Requirement at CFB Goose Bay, Newfoundland and Labrador.
+
+**Business requirements (extracted):**
+  - The ABO is to be delivered as and when ordered for a three year period from date of contract award with the possibility of two optional one-year Supply Periods.
+
 
 ## Other IT
-### GCITSM NextGen - What We Heard Report - BPM025298  —  _Strong fit_
-- **Closes:** 2027-01-08T00:00:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *D302A
-- **Category:** *SRV
-- **Contact:** Chantal,Deland
-- **Reference:** SSC-26-00035452:T
-- **Why IT:** GSIN *D302A
-- **Claude-fit signals:** + report, + summariz
-
-**Technical requirements (extracted):**
-  - This notice is provided for information purposes only.
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
-
-### Local Internet Access Services (LIAS)  —  _Unlikely_
-- **Closes:** 2065-04-27T09:15:00
-- **Buyer:** Shared Services Canada
-- **GSIN:** *D304A
-- **Category:** *SRV
-- **Contact:** Akram,Itani
-- **Reference:** SSC-26-00035398:T
-- **Why IT:** GSIN *D304A
-- **Claude-fit signals:** —
-
-**Technical requirements (extracted):**
-  - Standardize resulting contracts for a more efficient and timely contract award process
-
-**Business requirements (extracted):**
-  - All suppliers that demonstrate the required experience and capacity will be qualified as part of the resulting Supply Arrangements (SAs) for opportunities to supply Canada with LIAS.&nbsp;The intent is to issue Supply Arrangements to all qualified ISPs.
-  - Formalize and consolidate pre-existing Legacy and Contracted Connections for ease of management and payment
-  - Recompete pre-existing Contracted Connections as they expire
-  - &nbsp;This RFSA is not a solicitation of bids or tenders and is intended to pre-qualify suppliers that possess the criteria required by SSC to be issued a Supply Arrangement.
-  - Although SSC intends to award as many SAs as possible resulting from this RFSA, there is no obligation to award a contract as a result of being issued an SA from this RFSA process.&nbsp;Procure to Pay (P2P) Portal:
-  - Procure to Pay (P2P) is an integral part of SSC’s contracting processes where all SSC requirements and solicitations are posted and managed.
-  - Suppliers must be registered and logged into P2P in order to submit a response.
-  - Registering for an account will allow vendors to view, respond, bid, invoice, and manage opportunities with SSC.
-  - Resources are available to assist your business with account setup and support.
-
-
-## Software and application development
-### Health Canada’s Digital Transformation Strategy – Pillar 2B – Enterprise External Portal  —  _Strong fit_
-- **Closes:** 2027-01-15T14:00:00
-- **Published:** 2026-12-17
-- **Buyer:** Department of Health (HC)
+### RFP - TBIPS - Tier 1 - R000219114 - OpenStack - Technology Architect - Level 3 - SSC  —  _Possible fit_
+- **Closes:** 2027-01-25T14:00:00
+- **Published:** 2026-12-18
+- **Buyer:** Shared Services Canada (SSC)
 - **UNSPSC:** *Information technology consultation services
-*Computer services
 - **Category:** *SRV
-- **Contact:** ahmad.omary@hc-sc.gc.ca
-- **Reference:** cb-859-82927000
-- **Why IT:** Software and application development: developer, programmer; UNSPSC/category *Information technology consultation services
-*Computer services
-- **Claude-fit signals:** + document, + writing
+- **Contact:** dusan.adamov@ssc-spc.gc.ca
+- **Reference:** cb-150-32854205
+- **Why IT:** UNSPSC/category *Information technology consultation services
+- **Claude-fit signals:** + writing
 
 **Technical requirements (extracted):**
-  - TASK BASED INFORMATICS PROFESSIONAL SERVICES (TBIPS)
-  - RFP Bidding Information:
-  - National Capital Region
-  - A.6 Programmer / Software Developer, Level 3
-  - C.7 IT Security Design Specialist
-  - I.4 Database Modeler / Information Management Modeler, Level 3
-  - I.5 Information Management Architect, Level 3
-  - CGI Information Systems and Management Consultants Inc.
-  - I4C INFORMATION TECHNOLOGY CONSULTING INC
-  - ISM Information Systems Management Corporation IN JOINT VENTURE
-  - Mindwire Systems Ltd.
-  - MINDWIRE SYSTEMS LTD., Akkada Professional Services inc., HubSpoke Inc., in Joint Venture
+  - NOTICE OF PROPOSED PROCUREMENT (NPP) for  TASK BASED INFORMATICS PROFESSIONAL SERVICES (TBIPS)
+  - This requirement is open only to those TBIPS Supply Arrangement Holders under EN578-170432 who qualified under Tier 1, under the National Capital Region (NCR) area, level of expertise and for the following category(ies):
+  - Adirondack Information Management Inc.
+  - TEKSYSTEMS CANADA CORP./SOCIÉTÉ TEKSYSTEMS CANADA
+  - There are security requirements associated with this requirement.
+  - For additional information, consult Part 6
+  - Security, Financial and Other Requirements, and Part 7 – Resulting Contract Clauses.
+  - Level of Security Requirement:
+  - Security Requirement:
+  - Minimum Corporate Security Required:
+  - Minimum Resource Security Required:
+  - Contracting Authority Information:
 
 **Business requirements (extracted):**
-  - RFP documents will not be emailed directly by the Contracting Authority to the Qualified Supply Arrangement Holders who are being invited or request to be invited to bid on this requirement.
-  - Instead, all documents for this Request for Proposal (RFP) are available to download in Word format, on CanadaBuys, in both official languages, under the Bidding Details tab of this NPP.
-  - All Questions & Answers (Q&A), including any resulting RFP amendments, will be uploaded directly to CanadaBuys as they become available and will NOT be emailed directly to any Bidders.
-  - It is the responsibility of the Bidder to monitor the tender notice on CANADABUYS.CANADA.CA for any activity such as RFP amendments, Q&A’s or bid extensions.
-  - Documents may be submitted in either official language.
   - The requirement is intended to result in the award of one (1) contract.
   - The following SA Holders have been invited to submit a proposal:
+  - Contract Services INC.
   - Please note that SA Holders do not need to have the required clearance to submit a bid.
   - For more information on personnel and organization security screening or security clauses, Bidders should refer to the Contract Security Program of Public Works and Government Services Canada (http://www.tpsgc-pwgsc.gc.ca/esc-src/introduction-eng.html) website.
   - Applicable Trade Agreements:
-  - The requirement is subject to the provisions of the World Trade Organization Agreement on Government Procurement (WTO-AGP), the Canada-Chile Free Trade Agreement (CCFTA), the Canada-Peru Free Trade Agreement (CPFTA), the Canada-Colombia Free Trade Agreement (CColFTA), the Canada-Panama Free Trade Agreement (CPanFTA), the Canada-Honduras Free-Trade Agreement, the Canada-European Union Comprehensive Economic and Trade Agreement (CETA), the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), the Canadian Free Trade Agreement (CFTA), the Canada-Ukraine Free Trade Agreement (CUFTA), the Agreement on Trade Continuity between Canada and the United Kingdom of Great Britain and Northern Ireland and the Canada-Korea Free Trade Agreement (CKFTA).
+  - All trade agreements apply to this procurement.
   - Proposed period of contract:
-
-### W7701-278145 Development of tools for analyzing spatial and hyperspectral data from UV to infrared  —  _Strong fit_
-[Full notice](https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110034005?anId=ANONYMOUS)
-- **Closes:** 2027-01-27T14:00:00
-- **Published:** 2026-12-17
-- **Buyer:** Department of Public Works and Government Services (PSPC)
-- **UNSPSC:** *Application or technology research and development service
-- **Category:** *SRV
-- **Contact:** josee.roy@tpsgc-pwgsc.gc.ca
-- **Reference:** WS5869707670-Doc6033515641
-- **Why IT:** Software and application development: software development, technology research and development; UNSPSC/category *Application or technology research and development service
-- **Claude-fit signals:** + analysis, + evaluation, + research
-
-**Technical requirements (extracted):**
-  - Public Services and Procurement Canada (PSPC) on behalf of Defence Research and Development Canada (DRDC), is issuing this Solicitation of Offers for the acquisition of specialized modelling, simulation and software development services in support of research, development, analysis and evaluation of military systems and capabilities  in Valcartier Research Center (VRC), as detailed in Annex Statement of Work.
-
-**Business requirements (extracted):**
-  - _See full notice / attachments._
+  - The proposed period of contract is two (2) years.
+  - The estimated level of effort of the contract will be for 800 days, eight (8) resources.
+  - Contracting Authority:
+  - Inquiries regarding this Request for Proposal (RFP) requirement must be submitted to the Contracting Authority named above.
 
 
 
