@@ -1,7 +1,7 @@
 # Government of Canada — daily IT bid opportunities
-_CanadaBuys open tender notices · generated 2026-12-20_
+_CanadaBuys open tender notices · generated 2026-12-21_
 
-**0** open IT opportunities published in the last 1 day(s). Scanned 952 open notices (183 strict IT matches).
+**0** open IT opportunities published in the last 1 day(s). Scanned 952 open notices (182 strict IT matches).
 
 
 ---
